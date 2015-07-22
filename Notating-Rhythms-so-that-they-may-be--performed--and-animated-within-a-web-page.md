@@ -101,8 +101,7 @@ The first beat of this pattern would be subdivided five times and the pattern 11
 
 **9) It should be possible to write a rhythm specification that can realize any rhythm that can be notated using standard music notation. By stretching single hits or rests over one or more beat subdivisions or a chosen number of beats, the rhythmic proportions of any conceivable rhythm can be reproduced using this notation**
 
-**10) It should be possible to describe a rhythm that contains any number of independent voices, in order to simulate the sound of a drum orchestra whose members each play an independent rhythm. Rhythm specifications that are delimited by commas, each specify an independent rhythm that is performed in synchrony with the other rhythms in a rhythm ensemble. 
-
+**10) It should be possible to describe a rhythm that contains any number of independent voices, in order to simulate the sound of a drum orchestra whose members each play an independent rhythm. Rhythm specifications that are delimited by commas, each specify an independent rhythm that is performed in synchrony with the other rhythms in a rhythm ensemble. When each rhythm in an ensemble contains the same number of beats, each subdivided the same as they are in all of the other voices of the ensemble, the Play Rhythm service is able to animate every voice of the ensemble in synchrony.**
 
 
 
