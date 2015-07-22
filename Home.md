@@ -30,11 +30,11 @@ In the usual box notation, the * symbol was used to mark the instants in a rhyth
 
  4) In the usual hand drummer's box notation, an unpunctuated line of boxes placed in a line from left to right represented a sequence of equally measured durations, the beginnings of which marked instants at which a drummer performing a rhythm would produce a specified drum sound or remain silent. Filling a square with a '*' symbol (o a '0' for my rhythm signature extension) meant that the rhythm rested for that slice of time. Any other non-zero, non-star symbol placed in a square represented a rhythm sound to play for that time slice. 
 
-So a string like *OSB*
+In my rhythm specifications,  a string like OOSBS
 
 would produce the box notation
 
-| * | O | S | B | * |
+| O | O | S | B | S |
 
 a five subdivision sequence of hits or rests
 
@@ -44,7 +44,28 @@ would specify the box notation
 
 | X | * | X | * | X | * |
 
-a six subdivision pattern.
+a six subdivision pattern. (The X in the box notation produced translates a 1 specification as 'make a generic hit' and a 0 as 'rest for this subdivision of the pattern's duration').
+
+5) The usual hand drummer's notation would add punctuation to a string of box notation squares to mark the boundaries of beats within a rhythm. Most rhythms with African heritage can be described as a sequence of beats each of which is subdivided into a certain chosen fixed count of subdivisions. In many of the rhythms played in Africa, the beats of the rhythm are uniformly subdivided into either four or three equal duration time slices. 
+
+In hand drummer's box notation, an ascending beat sequence number, counting up from 1, would be placed above a box notation square every 4 or 3 squares depending on the subdivision scheme that was in effect for the rhythm. 
+
+In my translation of this idea, hyphens are inserted in symbol strings to mark the bounds of each beat of a rhythm pattern.
+
+The rhythm  pattern string 100-010-001-000, for example, would specify the box notation arrangement
+
+ 1            2           3           4
+| X | * | * | * | X | * | * | * | X | * | * | * |
+
+which tells the drummer to make a sound every fourth square.
+
+
+
+
+
+
+
+
 
 
 
