@@ -7,4 +7,4 @@ I intend that this WIKI will document an ever increasing proportion of what I an
 
 My SongTrellis website provides a [Play Rhythm service](http://www.songtrellis.com/playRhythm) and a rhythm repository, the [SongTrellis Rhythm Web](http://www.songtrellis.com/rhythmRegister/RhythmClassifications.html), that can perform and animate thousands of different rhythm.
 
-I invite others to use these tools and the results they generate to rhythmically illustrate and craft demonstrations in the submissions they may make to this WIKI. 
+I invite others to use these tools and the results they generate to rhythmically illustrate and craft demonstrations that are used in the submissions they may make to this WIKI. 
