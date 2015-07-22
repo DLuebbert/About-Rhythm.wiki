@@ -32,7 +32,7 @@ I had a need to express rhythms in a less specific, abstract form that expressed
 
   For this abstract form of rhythm description, which I called a **rhythm signature**, I decided to use a 1 symbol to represent any of the hits of a rhythm  and  a 0 symbol to represent a rhythm's rests.
 
- It's easy to write software that computes the signature of a particular rhythm orchestration and uses that signature to identify other orchestrations that might already be recorded that decorate that same idea in a different way.
+ It's easy to write software that computes the signature of a particular rhythm orchestration and uses that signature to identify other orchestrations that might already be recorded that decorate a common  idea in a different way.
 
 **4) Unpunctuated strings of atomic symbols would be interpreted as a sequence of equally subdivided durations that mark an interval in which a specified drum hit or rest is performed.**
 
