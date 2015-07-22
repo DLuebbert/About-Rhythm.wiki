@@ -6,7 +6,7 @@ To satisfy that desire, I felt that I could craft a rhythm description language 
 
 I started my design by translating informal notations that I learned during my years of hand drum study into a computer parsable form and then extended those notational ideas to produce the description language that I required. 
 
-My rhythm description requirements:
+My requirements for rhythm description design were:
 
  **1) Rhythm descriptions needed to be written in a form that could be passed as a parameter as part of the URLs that the playRhythm service responded to.**
 
