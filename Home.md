@@ -1,10 +1,14 @@
-This WIKI will document what I know about notating rhythms, inventing new rhythms, learning and performing rhythms, and composing music using a rhythm vocabulary.
+This WIKI will document an ever increasing proportion of what I know about notating rhythms, inventing new rhythms, analyzing and understanding rhythms, learning and performing rhythms, and composing music using a rhythm vocabulary.
 
-Several years ago I wanted to demonstrate rhythm examples by means of my [SongTrellis website](http://www.songtrellis.com), so that I could create a [compendium of rhythms](http://www.songtrellis.com/rhythmRegister/RhythmClassifications.html) there. 
+Several years ago I wanted to be able to rapidly and accurately create rhythm examples that could be performed and animated on web pages of my [SongTrellis website](http://www.songtrellis.com). 
 
-I found that I needed to craft a rhythm description language to notate rhythms and create a corresponding  Play Rhythm service that can perform notated rhythms that are submitted to the service. 
+I intended to use that capability to create a [compendium of rhythms](http://www.songtrellis.com/rhythmRegister/RhythmClassifications.html) for the site. 
 
-My requirements for the rhythm language:
+To satisfy that desire, I felt that I could craft a rhythm description language capable of notating  rhythms that I would like to study and and then create a corresponding  Play Rhythm service for SongTrellis that could perform rhythms that are notated using that language. 
+
+I started my design by translating informal notations that I learned during my years of hand drum study into a computer parsable form and then extended those notational ideas to produce the language that I required. 
+
+My  rhythm language requirements:
 
   1) Rhythm descriptions needed to be in a form that could be passed as a parameter of the URLs that the playRhythm service responded to.
 
@@ -14,10 +18,17 @@ My requirements for the rhythm language:
 
 In the usual box notation, the * symbol was used to mark the instants in a rhythm where no sound is produced.  
 
-  3) I also wanted to express rhythms in an abstract form that expressed a rhythm as pattern of drum hits that produced sounds and rests, which passed without making sounds.
+  3) I also needed to express rhythms in a less specific, abstract form that expressed a rhythm as a sequence of drum hits and rests, which obscured the specification of the rhythm as a particular sound sequence. I wanted to be able to represent a rhythm as a pattern of activity and rest, rather than a specific sequence of hand and arm motions. 
 
-    For this abstract form of rhythm description, I wanted to use '1' to represent a rhythm hit and '0' to represent an instant of silence or rest.
+ During my studies I had recognized that rhythms that were orchestrated differently but used the same patterns of hits and rests, shared an identical underlying feeling. I realized that many different rhythm orchestrations could be perceived as a single rhythm idea dressed in varied clothing.
 
- 4) In the usual hand drummer's box notation, an unpunctuated line of boxes placed in a line from left to right represented a sequence of equally measured durations, the beginnings of which marked instants at which a drummer performing a rhythm would produce a drum sound or remain silent.
+Knowing this, in practice I would focus first on learning to follow the pattern of activity and rest of a rhythm playing it with only one drum sound and then later practice the specific sounds of the rhythm performance after I had mastered and memorized its underlying pattern. 
+
+Rather than learning N different rhythms, I could collapse that down to learning a single rhythm feeling that I could dress/express using different palettes of drum sounds.  
+
+    For this abstract form of rhythm description, which I started to call a rhythm signature, I decided to use a '1' symbol to represent any of the hits of a rhythm  and  a '0' symbol to represent a rhythm's rests.  
+
+ 4) In the usual hand drummer's box notation, an unpunctuated line of boxes placed in a line from left to right represented a sequence of equally measured durations, the beginnings of which marked instants at which a drummer performing a rhythm would produce a specified drum sound or remain silent.
+
+
      
-
