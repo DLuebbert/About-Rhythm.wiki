@@ -78,7 +78,7 @@ which tells the drummer to make a sound every fourth square.
 
 **6) Multi-beat rhythm patterns can be scaled down to fit within the time of a single beat by square bracketing them
 
-Example: SOOB-[BOB-BOOB]-BB0 specifies a three beat pattern. The first beat is subdivided 4 times. The second beat is subdivided into two equal parts, the first half which is subdivided 3 times and the second half is subdivided 4 times. The third beat is subdivided 3 times.
+Example: <a href="http://www.songtrellis.com/playRhythm?rhythm=SOOB-[BOB-BOOB]-BB0&fClickTrack=1">SOOB-[BOB-BOOB]-BB0</a> specifies a three beat pattern. The first beat is subdivided 4 times. The second beat is subdivided into two equal parts, the first half which is subdivided 3 times and the second half is subdivided 4 times. The third beat is subdivided 3 times.
 
 **6) Multi-beat patterns would be scaled  to fit over the duration of any number of beats by placing a positive integer value in front of the left bracket. That integer specifies the number of beats over which to stretch the pattern**
 
@@ -104,6 +104,5 @@ The first beat of this pattern would be subdivided five times and the pattern 11
 **10) It should be possible to describe a rhythm that contains any number of independent voices, in order to simulate the sound of a drum orchestra whose members each play an independent rhythm. Rhythm specifications that are delimited by commas, each specify an independent rhythm that is performed in synchrony with the other rhythms in a rhythm ensemble.**
 
 When each rhythm in an ensemble contains the same number of beats, each subdivided the same as they are in all of the other voices of the ensemble, the Play Rhythm service is able to animate the entire rhythm ensemble in synchrony.
-
 
 
