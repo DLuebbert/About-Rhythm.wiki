@@ -98,3 +98,11 @@ Example:
   1_4[111-11]-011
 
 The first beat of this pattern would be subdivided five times and the pattern 111-11 would be stretched to bit within the time of the second through fifth subdivisions of beat 1, with a 1 hit to be played within the first subdivision of the beat. 
+
+**9) It should be possible to write a rhythm specification that can realize any rhythm that can be notated using standard music notation. By stretching single hits or rests over one or more beat subdivisions or a chosen number of beats, the rhythmic proportions of any conceivable rhythm can be reproduced using this notation**
+
+
+
+
+
+
