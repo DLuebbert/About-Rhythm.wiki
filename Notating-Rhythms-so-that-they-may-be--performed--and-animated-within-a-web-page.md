@@ -99,7 +99,7 @@ Example:
 
 The first beat of this pattern would be subdivided five times and the pattern 111-11 would be stretched to bit within the time of the second through fifth subdivisions of beat 1, with a 1 hit to be played within the first subdivision of the beat. 
 
-**9) It should be possible to write a rhythm specification that can realize any rhythm that can be notated using standard music notation. By stretching single hits or rests over one or more beat subdivisions or a chosen number of beats, the rhythmic proportions of any conceivable rhythm can be reproduced using this notation**
+**9) It should be possible to write a rhythm specification that can realize any rhythm that can be notated using standard music notation. By stretching single hits or rests over one or more beat subdivisions or a chosen number of beats, the rhythmic proportions of any rhythm that can be specified using normal music notation should be able to be reproduced using this notation**
 
 **10) It should be possible to describe a rhythm that contains any number of independent voices, in order to simulate the sound of a drum orchestra whose members each play an independent rhythm. Rhythm specifications that are delimited by commas, each specify an independent rhythm that is performed in synchrony with the other rhythms in a rhythm ensemble.**
 
