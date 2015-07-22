@@ -42,7 +42,7 @@ I had a need to express rhythms in a less specific, abstract form that expressed
 
 In the usual hand drummer's box notation, an unpunctuated line of boxes placed in a line from left to right represented a sequence of equally measured durations, the beginnings of which marked instants at which a drummer performing a rhythm would produce a specified drum sound or remain silent. Filling a square with a '*' symbol (o a '0' for my rhythm signature extension) meant that the rhythm rested for that slice of time. Any other non-zero, non-star symbol placed in a square represented a rhythm sound to play for that time slice. 
 
-In my rhythm specifications,  a string like OOSBS
+In my rhythm specifications,  a string like [OOSBS](http://www.songtrellis.com/playRhythm?rhythm=OOSBS)
 
 would produce the box notation
 
@@ -50,7 +50,7 @@ would produce the box notation
 
 a five subdivision sequence of hits or rests
 
-and  101010
+and  [101010](http://www.songtrellis.com/playRhythm?rhythm=101010)
 
 would specify the box notation
 
@@ -66,7 +66,7 @@ In hand drummer's box notation, an ascending beat sequence number, counting up f
 
 In my translation of this idea, hyphens are inserted in symbol strings to mark the bounds of each beat of a rhythm pattern.
 
-The rhythm  pattern string 100-010-001-000, for example, would specify the box notation arrangement
+The rhythm  pattern string [100-010-001-000](http://www.songtrellis.com/playRhythm?rhythm=100-010-001-000&fClickTrack=1), for example, would specify the box notation arrangement
 
 
 
@@ -104,7 +104,6 @@ The first beat of this pattern would be subdivided five times and the pattern 11
 **10) It should be possible to describe a rhythm that contains any number of independent voices, in order to simulate the sound of a drum orchestra whose members each play an independent rhythm. Rhythm specifications that are delimited by commas, each specify an independent rhythm that is performed in synchrony with the other rhythms in a rhythm ensemble.**
 
 When each rhythm in an ensemble contains the same number of beats, each subdivided the same as they are in all of the other voices of the ensemble, the Play Rhythm service is able to animate the entire rhythm ensemble in synchrony.
-
 
 
 
