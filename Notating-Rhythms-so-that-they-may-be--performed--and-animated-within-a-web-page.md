@@ -18,17 +18,19 @@ These symbols correspond to the different kinds of percussion sounds that drumme
 
 In the usual box notation, the * symbol was used to mark the instants in a rhythm where no sound is produced (a rest).  
 
-  **3) The '1' symbol would be used to specify a generic, undifferentiated drum sound, and the '0' symbol would be used as a synonym for a rest specification.**
+  **3) The '1' symbol would be used to specify a generic, undifferentiated drum sound, and the '0' (zero) symbol would be used as a synonym for a rest specification.**
 
 I needed to express rhythms in a less specific, abstract form that expressed a rhythm as a sequence of drum hits and rests, which obscured the specification of the rhythm as a particular sound sequence. I wanted to be able to represent a rhythm as a pattern of activity and rest, rather than a specific sequence of hand and arm motions. 
 
  During my studies I had recognized that rhythms that were orchestrated differently but used the same patterns of hits and rests, shared an identical underlying feeling. I realized that many different rhythm orchestrations could be perceived as a single rhythm idea dressed in varied clothing.
 
-  Knowing this, in practice I would focus first on learning to follow the pattern of activity and rest of a rhythm playing it with only one drum sound and then later practice the specific sounds of the rhythm performance after I had mastered and memorized its underlying pattern. 
+  Knowing this, when I practiced a rhythm I would focus first on learning to follow the pattern of activity and rest of a rhythm, by playing it using  only a single drum sound, and then later practice the specific sounds of the rhythm performance after I had mastered and memorized its underlying pattern. 
 
-  Rather than learning N different rhythms, I could collapse that down to learning a single rhythm feeling that I could dress/express using different palettes of drum sounds.  
+  Rather than having to learn and distinguish N different rhythms that sounded nearly the same, I could instead pay attention first to their common rhythm sensation, and then learn how to decorate that using different selections and combinations of drum sounds to produce the different variations of that idea.  
 
-  For this abstract form of rhythm description, which I started to call a rhythm signature, I decided to use a 1 symbol to represent any of the hits of a rhythm  and  a 0 symbol to represent a rhythm's rests.  
+  For this abstract form of rhythm description, which I decided should be called a rhythm signature, I decided to use a 1 symbol to represent any of the hits of a rhythm  and  a 0 symbol to represent a rhythm's rests.
+
+ It's easy to write software that computes the signature of a particular rhythm orchestration and uses that signature to identify other orchestrations that might already be recorded that decorate that same idea in a different way.
 
 **4) Unpunctuated strings of atomic symbols would be interpreted as a sequence of equally subdivided durations that mark an interval in which a specified drum hit or rest is performed.**
 
