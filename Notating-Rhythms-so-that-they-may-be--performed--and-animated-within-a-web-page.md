@@ -107,3 +107,6 @@ Example:
 **10) It should be possible to describe a rhythm that contains any number of independent voices, in order to simulate the sound of a drum orchestra whose members each play an independent rhythm. Rhythm specifications that are delimited by commas, each specify an independent rhythm that is performed in synchrony with the other rhythms in a rhythm ensemble.**
 
 When each rhythm in an ensemble contains the same number of beats, each subdivided the same as they are in all of the other voices of the ensemble, the Play Rhythm service is able to animate each voice of the  rhythm ensemble in synchrony with all of the other voices of the ensemble.
+
+Example:
+<a href="http://www.songtrellis.com/playRhythm?bpm=99&rhythm=*BOB-***S-**OO-BO*O-****,*B*B-**O*-*B**-*OO*-*OB*,1001-0100-1001-0100-1011">rhythm=*BOB-***S-**OO-BO*O-****,*B*B-**O*-*B**-*OO*-*OB*,1001-0100-1001-0100-1011</a>
