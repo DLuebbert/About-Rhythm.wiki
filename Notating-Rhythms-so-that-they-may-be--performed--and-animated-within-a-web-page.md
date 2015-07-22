@@ -63,6 +63,7 @@ In my translation of this idea, hyphens are inserted in symbol strings to mark t
 The rhythm  pattern string 100-010-001-000, for example, would specify the box notation arrangement
 
  1            2           3           4
+
 | X | * | * | * | X | * | * | * | X | * | * | * |
 
 which tells the drummer to make a sound every fourth square.
