@@ -75,4 +75,15 @@ Example: SOOB-3[BOB-BOOB]-BB0 specifies a five beat pattern. The bracketed patte
 
 **7) A bracketed symbol string within a beat would scale the bracketed pattern down to play within the duration of a single hit of the pattern outside of the brackets**
 
-**8) Bracketed rhythm patterns within a beat would be scaled to fit within the duration of more than one hit of in a rhythm by preceding the left bracket with an integer value that specifies the number of beat subdivisions over which the pattern should be stretched.** 
+Example:
+ 1[111-11]-011
+
+ would scale the bracketed pattern 111-11 to play within the time of the second half of the first beat of the larger pattern 
+
+**8) Bracketed rhythm patterns within a beat would be scaled to fit within the duration of more than one hit of in a rhythm by preceding the left bracket with an integer value that specifies the number of beat subdivisions over which the pattern should be stretched.**
+
+Example:
+
+  1_4[111-11]-011
+
+The first beat of this pattern would be subdivided five times and the pattern 111-11 would be stretched to bit within the time of the second through fifth subdivisions of beat 1, with a 1 hit to be played within the first subdivision of the beat. 
