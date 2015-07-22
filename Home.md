@@ -22,11 +22,11 @@ In the usual box notation, the * symbol was used to mark the instants in a rhyth
 
  During my studies I had recognized that rhythms that were orchestrated differently but used the same patterns of hits and rests, shared an identical underlying feeling. I realized that many different rhythm orchestrations could be perceived as a single rhythm idea dressed in varied clothing.
 
-Knowing this, in practice I would focus first on learning to follow the pattern of activity and rest of a rhythm playing it with only one drum sound and then later practice the specific sounds of the rhythm performance after I had mastered and memorized its underlying pattern. 
+  Knowing this, in practice I would focus first on learning to follow the pattern of activity and rest of a rhythm playing it with only one drum sound and then later practice the specific sounds of the rhythm performance after I had mastered and memorized its underlying pattern. 
 
-Rather than learning N different rhythms, I could collapse that down to learning a single rhythm feeling that I could dress/express using different palettes of drum sounds.  
+  Rather than learning N different rhythms, I could collapse that down to learning a single rhythm feeling that I could dress/express using different palettes of drum sounds.  
 
-    For this abstract form of rhythm description, which I started to call a rhythm signature, I decided to use a '1' symbol to represent any of the hits of a rhythm  and  a '0' symbol to represent a rhythm's rests.  
+  For this abstract form of rhythm description, which I started to call a rhythm signature, I decided to use a 1 symbol to represent any of the hits of a rhythm  and  a 0 symbol to represent a rhythm's rests.  
 
  4) In the usual hand drummer's box notation, an unpunctuated line of boxes placed in a line from left to right represented a sequence of equally measured durations, the beginnings of which marked instants at which a drummer performing a rhythm would produce a specified drum sound or remain silent.
 
