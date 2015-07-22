@@ -16,13 +16,13 @@ If a Play Rhythm was submitted without a rhythm= parameter, a new rhythm descrip
 
 playRhythm URLs could be emailed or posted as links on web pages to share or publicize a rhythm. 
 
-  **2) The atomic symbols used in the language would be the usual alphanumeric symbols that hand drummers already use when they create hand drummers box notation to describe a rhythm (B,O,S,M,H,T,X,So,Ss,r and *).** 
+  **2) The atomic symbols used in the language would be the usual alphanumeric symbols that hand drummers already use to represent hits and rests within a rhythm when they create hand drummers box notation to describe a rhythm (B,O,S,M,H,T,X,So,Ss,r and *).** 
 
 These symbols correspond to the different kinds of percussion sounds that drummers can produce during one hit of a rhythm.
 
    The hit symbols that needed to be used were B for Bass (striking the center of drum with flattened hand to produce its lowest pitch), O for Tone (striking the rim of the drum with lined up fingers to produce a ringing edge of drum tone), S for Slap, M for Muffled tone, H for Heel, T for Toe or Touch, So for Stick strike near the rim of a drum that produces a louder Tone, Ss for Stick striking the Side hardware or shell of a drum, r for rim strike with single finger,  X for a generic undifferentiated hit like a bell or cymbal stroke, plus a number of additional symbols. 
 
-In the usual box notation, the * symbol was used to mark the instants in a rhythm where no sound is produced (a rest).  
+In the usual box notation, the * symbol was used to mark the intervals within a rhythm where no sound is to be produced (a rest).  
 
   **3) The '1' symbol would be used to specify a generic, undifferentiated drum sound, and the '0' (zero) symbol would be used as a synonym for a rest specification.**
 
