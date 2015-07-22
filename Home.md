@@ -4,3 +4,5 @@ I intend that this WIKI will document an ever increasing proportion of what I an
 - **analyzing and understanding rhythms**
 - **learning and performing rhythms** and 
 - **composing music using a rhythm vocabulary**.
+
+My SongTrellis website provides a [Play Rhythm service](http://www.songtrellis.com/playRhythm) and a rhythm repository, the [SongTrellis Rhythm Web](http://www.songtrellis.com/rhythmRegister/RhythmClassifications.html), that can perform and animate thousands of different rhythms 
