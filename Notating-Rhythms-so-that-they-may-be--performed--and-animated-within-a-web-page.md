@@ -16,7 +16,7 @@ playRhythm URL can be emailed or posted as links on web pages to share a rhythm 
 
 These symbols correspond to the different kinds of percussion sounds that drummers can produce during one hit of a rhythm.
 
-   The hit symbols that needed to be used were B for Bass, O for Tone, S for Slap, M for Muffled tone, H for Heel, T for Toe or Touch, So for Stick strike near the rim of a drum that produces a Tone, Ss for Stick striking the Side hardware or shell of a drum, r for rim strike with single finger, plus a number of additional symbols, X for a generic undifferentiated hit like a bell or cymbal stroke. 
+   The hit symbols that needed to be used were B for Bass (striking the center of drum with flattened hand to produce its lowest pitch), O for Tone (striking the rim of the drum with lined up fingers to produce a ringing edge of drum tone), S for Slap, M for Muffled tone, H for Heel, T for Toe or Touch, So for Stick strike near the rim of a drum that produces a louder Tone, Ss for Stick striking the Side hardware or shell of a drum, r for rim strike with single finger,  X for a generic undifferentiated hit like a bell or cymbal stroke, plus a number of additional symbols. 
 
 In the usual box notation, the * symbol was used to mark the instants in a rhythm where no sound is produced (a rest).  
 
