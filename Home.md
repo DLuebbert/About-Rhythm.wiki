@@ -1,4 +1,9 @@
-This WIKI will document an ever increasing proportion of what I know about notating rhythms, inventing new rhythms, analyzing and understanding rhythms, learning and performing rhythms, and composing music using a rhythm vocabulary.
+This WIKI will document an ever increasing proportion of what I know about 
+-**notating rhythms** 
+-**inventing rhythms**
+- **analyzing and understanding rhythms**
+-**learning and performing rhythms** and 
+-**composing music using a rhythm vocabulary**.
 
 Several years ago I wanted to be able to rapidly and accurately create rhythm examples that could be performed and animated on web pages of my [SongTrellis website](http://www.songtrellis.com). 
 
