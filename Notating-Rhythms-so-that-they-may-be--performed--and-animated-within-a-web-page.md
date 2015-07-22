@@ -67,6 +67,6 @@ which tells the drummer to make a sound every fourth square.
 
 **6) Rhythm patterns can be scaled up to fit over the duration of any number of beats by bracketing a pattern that begins and ends on a beat boundary and then preceding the left bracket symbol with an integer that specifies the number of beats over which to stretch the pattern**
 
-**7) A bracketed symbol string within a beat, scales the bracketed pattern down to play within the duration of a single of the pattern outside of the brackets
+**7) A bracketed symbol string within a beat, scales the bracketed pattern down to play within the duration of a single of the pattern outside of the brackets**
 
 **8) Bracketed rhythm patterns within a beat can be scaled to fit within the duration of more than one hit of in a rhythm by preceding the left bracket with an integer value that specifies the number of beat subdivisions over which the pattern should be stretched.** 
