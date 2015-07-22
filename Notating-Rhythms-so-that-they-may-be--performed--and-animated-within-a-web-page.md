@@ -30,7 +30,7 @@ I needed to express rhythms in a less specific, abstract form that expressed a r
 
   For this abstract form of rhythm description, which I started to call a rhythm signature, I decided to use a 1 symbol to represent any of the hits of a rhythm  and  a 0 symbol to represent a rhythm's rests.  
 
-**4) Strings of the atomic symbols are interpreted as a sequence of equally subdivided durations that mark an interval in which a specified drum hit or rest is performed.**
+**4) Unpunctuated strings of atomic symbols would be interpreted as a sequence of equally subdivided durations that mark an interval in which a specified drum hit or rest is performed.**
 
 In the usual hand drummer's box notation, an unpunctuated line of boxes placed in a line from left to right represented a sequence of equally measured durations, the beginnings of which marked instants at which a drummer performing a rhythm would produce a specified drum sound or remain silent. Filling a square with a '*' symbol (o a '0' for my rhythm signature extension) meant that the rhythm rested for that slice of time. Any other non-zero, non-star symbol placed in a square represented a rhythm sound to play for that time slice. 
 
