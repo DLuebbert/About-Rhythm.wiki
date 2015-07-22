@@ -8,17 +8,21 @@ To satisfy that desire, I felt that I could craft a rhythm description language 
 
 I started my design by translating informal notations that I learned during my years of hand drum study into a computer parsable form and then extended those notational ideas to produce the language that I required. 
 
-My  rhythm language requirements:
+My rhythm language requirements:
 
-  1) Rhythm descriptions needed to be in a form that could be passed as a parameter of the URLs that the playRhythm service responded to.
+  1) **Rhythm descriptions needed to be in a form that could be passed as a parameter of the URLs that the playRhythm service responded to**.
 
-  2) The atomic symbols used in the language would be the usual alphanumeric symbols that hand drummers already use when they create hand drummers box notation to describe a rhythm. These symbols correspond to the different kinds of percussion sounds that drummers can produce during one hit of the rhythm.
+  2) **The atomic symbols used in the language would be the usual alphanumeric symbols that hand drummers already use when they create hand drummers box notation to describe a rhythm (B,O,S,M,H,T,X,So,Ss,r and *).** 
 
-   The hit symbols that needed to be used were B for Bass, O for Tone, S for Slap, M for Muffled tone, H for Heel, T for Toe or Touch, SO for Stick strike near the rim of a drum that produces a Tone, SS for Stick striking the Side hardware or shell of a drum, r for rim strike with single finger, plus a number of additional symbols, X for a generic undifferentiated hit like a bell or cymbal stroke. 
+These symbols correspond to the different kinds of percussion sounds that drummers can produce during one hit of the rhythm.
+
+   The hit symbols that needed to be used were B for Bass, O for Tone, S for Slap, M for Muffled tone, H for Heel, T for Toe or Touch, So for Stick strike near the rim of a drum that produces a Tone, Ss for Stick striking the Side hardware or shell of a drum, r for rim strike with single finger, plus a number of additional symbols, X for a generic undifferentiated hit like a bell or cymbal stroke. 
 
 In the usual box notation, the * symbol was used to mark the instants in a rhythm where no sound is produced.  
 
-  3) I also needed to express rhythms in a less specific, abstract form that expressed a rhythm as a sequence of drum hits and rests, which obscured the specification of the rhythm as a particular sound sequence. I wanted to be able to represent a rhythm as a pattern of activity and rest, rather than a specific sequence of hand and arm motions. 
+  3) **The '1' symbol would specify a generic, undifferentiated drum sound, and the '0' symbol would be a synonym for a rest specification.**
+
+I needed to express rhythms in a less specific, abstract form that expressed a rhythm as a sequence of drum hits and rests, which obscured the specification of the rhythm as a particular sound sequence. I wanted to be able to represent a rhythm as a pattern of activity and rest, rather than a specific sequence of hand and arm motions. 
 
  During my studies I had recognized that rhythms that were orchestrated differently but used the same patterns of hits and rests, shared an identical underlying feeling. I realized that many different rhythm orchestrations could be perceived as a single rhythm idea dressed in varied clothing.
 
@@ -28,7 +32,9 @@ In the usual box notation, the * symbol was used to mark the instants in a rhyth
 
   For this abstract form of rhythm description, which I started to call a rhythm signature, I decided to use a 1 symbol to represent any of the hits of a rhythm  and  a 0 symbol to represent a rhythm's rests.  
 
- 4) In the usual hand drummer's box notation, an unpunctuated line of boxes placed in a line from left to right represented a sequence of equally measured durations, the beginnings of which marked instants at which a drummer performing a rhythm would produce a specified drum sound or remain silent. Filling a square with a '*' symbol (o a '0' for my rhythm signature extension) meant that the rhythm rested for that slice of time. Any other non-zero, non-star symbol placed in a square represented a rhythm sound to play for that time slice. 
+ 4) **Strings of the atomic symbols are interpreted as a sequence of subdivided durations that mark an interval in which a specified drum sound or rest is performed.**
+
+In the usual hand drummer's box notation, an unpunctuated line of boxes placed in a line from left to right represented a sequence of equally measured durations, the beginnings of which marked instants at which a drummer performing a rhythm would produce a specified drum sound or remain silent. Filling a square with a '*' symbol (o a '0' for my rhythm signature extension) meant that the rhythm rested for that slice of time. Any other non-zero, non-star symbol placed in a square represented a rhythm sound to play for that time slice. 
 
 In my rhythm specifications,  a string like OOSBS
 
@@ -46,7 +52,9 @@ would specify the box notation
 
 a six subdivision pattern. (The X in the box notation produced translates a 1 specification as 'make a generic hit' and a 0 as 'rest for this subdivision of the pattern's duration').
 
-5) The usual hand drummer's notation would add punctuation to a string of box notation squares to mark the boundaries of beats within a rhythm. Most rhythms with African heritage can be described as a sequence of beats each of which is subdivided into a certain chosen fixed count of subdivisions. In many of the rhythms played in Africa, the beats of the rhythm are uniformly subdivided into either four or three equal duration time slices. 
+5) **Beat boundaries are marked by the hyphen symbol, '-'**
+
+ The usual hand drummer's notation would add punctuation to a string of box notation squares to mark the boundaries of beats within a rhythm. Most rhythms with African heritage can be described as a sequence of beats each of which is subdivided into a certain chosen fixed count of subdivisions. In many of the rhythms played in Africa, the beats of the rhythm are uniformly subdivided into either four or three equal duration time slices. 
 
 In hand drummer's box notation, an ascending beat sequence number, counting up from 1, would be placed above a box notation square every 4 or 3 squares depending on the subdivision scheme that was in effect for the rhythm. 
 
