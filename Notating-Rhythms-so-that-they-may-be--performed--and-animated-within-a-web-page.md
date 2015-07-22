@@ -10,7 +10,7 @@ My rhythm language requirements:
 
  **1) Rhythm descriptions needed to be written in a form that could be passed as a parameter as part of the URLs that the playRhythm service responded to.**
 
-playRhythm URL can be emailed or posted as links on web pages to share a rhythm with others. 
+playRhythm URLs could be emailed or posted as links on web pages to share or publicize a rhythm. 
 
   **2) The atomic symbols used in the language would be the usual alphanumeric symbols that hand drummers already use when they create hand drummers box notation to describe a rhythm (B,O,S,M,H,T,X,So,Ss,r and *).** 
 
