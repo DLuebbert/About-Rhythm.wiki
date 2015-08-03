@@ -51,7 +51,7 @@ SongTrellis's Play Rhythm service plays predefined MIDI sounds to perform any of
 
 The rhythm pattern descriptor 
 
-**1011-0101-0111-0111**
+**[1011-0101-0111-0111](http://www.songtrellis.com/playRhythm?bpm=72&rhythm=1011-0101-0111-0111)**
 
 would tell a drummer or the Play Rhythm service to perform a four beat pattern in a loop, with every beat of the pattern divided 4 times. Using this subdivision scheme, the duration of each of the 16 subdivisions of the rhythm will be equal throughout the pattern. 
 
@@ -78,3 +78,17 @@ Or substituting the word click to show that a rest has clicked past in the patte
 **Tone**-click-Tone-**click**-Bass-Slap-**click**-Tone-click-**Slap**-click-Tone
 
 Repeating this phrase, pronouncing each word at a fixed rate, mantra-like,  and nodding your head for the capitalized words in the phrase to mark the beginnings of beats in the pattern, by wrapping back from the last Tone to the first Tone of the pattern without altering your tempo of pronunciation, you can sense the length and feeling of the rhythm and can memorize the sequence and timing of the specific drum hits used in the pattern.   
+
+Now lets try an example where the subdivision scheme varies between beats. In such rhythms, the rate of subdivisions passing in the rhythm is no longer fixed throughout the rhythm. Instead, whenever the subdivision count for beats varies, there is a momentary sensation of the rhythm speeding or slowing between the beats where the subdivision count varies. 
+
+When the rhythm 
+
+111-1111-1111-111-1111
+
+is performed, beats 1 and 4 are subdivided three times, and beats 2, 3, and five are subdivided four times. 
+
+To successfully perform such a rhythm, a drummer would have to feel how the subdivision sizes change and vary the subdivision flow appropriately. 
+
+It takes a great deal of practice to internalize this feeling and make the rhythm performance flow. Fortunately, computer software that can perform and animate this notation can ease the labor of gaining intuition that allows one to pre-hear and perform this type of pattern, where the subdivision count varies within a pattern..
+
+
