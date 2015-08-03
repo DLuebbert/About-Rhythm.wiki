@@ -8,8 +8,17 @@ If a MIDI plugin is installed for the browser, the page will perform the rhythm 
 
 The **rhythm=** parameter in a URL describes the rhythm to be performed using the SongTrellis Rhythm Description language.
 
-Example: rhythm=101-111-010-000   or
-         rhythm=O*S-OBO-*S*-***
+Example: rhythm=101-111-010-000 
+  
+      will perform the 101-111-010-000 rhythm
+
+Example: rhythm=O*S-OBO-*S*-***
+
+      will notate and play the rhythm specified by the notation string 'O*S-OBO-*S*-***'
+
+Example: rhythm=1010-0101,0001-1000
+
+      will notate and play the two beat rhythm 1010-0101 and the two beat rhythm 0001-1000 in synchrony as a rhythm ensemble
 
 The **bpm=** parameter sets the tempo of the rhythm performance. The bpm parameter value can be an integer value within the range 1 to 999 or a floating point value within the range 1.0000 to 999.9999
 
@@ -49,6 +58,51 @@ will mute the playback of the first rhythm voice of the rhythm ensemble
 sound3=1
 
 will allow the playback of the third rhythm voice to sound
+
+When a &display parameter is added to a URL, the rhythm web page is displayed without sound player controls being shown and without including buttons which would allow it to be added to the SongTrellis site's Rhythm Web repository. Including a display parm, neatens the web page so that it may be printed.
+
+A reps= parameter setting controls how many repetitions of the rhythm will be included in the MIDI performance that is generated for the rhythm.
+
+reps=4 is the default repetition setting that will be assumed if the parameter is not included in the playRhythm URL.
+
+reps=1 would cause a MIDI sequence to be generated which performs the rhythm a single time. 
+
+A set of parameters inst1=, inst2=, inst3= etc. can be included in the URL to control the MIDI instrument sound that will be used to play any sound symbol used in its corresponding rhythm pattern.
+
+The format of inst= parameter values is complex. 
+
+The parameter value consists of a comma delimited list of declarations for each drum sound symbol whose performance is being altered from its default value. 
+
+Each drum sound declaration consists of the drum sound symbol followed by a colon, followed by a parenthesized set of drum sound sub parameters.
+
+Example inst= parameter: 
+
+inst2=O:(inst:16384,vol:96,pan:64,2,db),S:(inst:84,vol:110,pan:1,3,g),B:(inst:16384,vol:127,pan:127,2,e)
+
+This parameter is used to change the default instrument performance settings for the O,S, and B drum symbols that may be used within the rhythm declaration for rhythm #2 within the rhythm ensemble
+
+The inst: subparameter value is an integer that selects the MIDI instrument that will be used to perform the rhythm. In this example, the inst setting for the 'O' drum sound symbol will be 16384
+
+The vol: subparameter value, an integer that may vary from 0 to 127, determines the relative volume of that drum sound within the rhythm performance. 
+
+In this example, the volume of the S symbol will be set to 110, which will result in that symbol playing at a little less than maximum volume.
+
+The pan: subparameter value,  an integer that may range from 1 to 127, determines the location position of the instrumental sound that will be played within the sound field of the generated MIDI sequence for the rhythm. 
+
+A pan: setting of 64 will place the specified drum sound in the center of the performance stereo sound field. A pan: setting of 1 will place the drum sound in the far left of the performance stereo sound field. A pan setting of 127 will place the drum sound in the far right of the performance stereo sound field.
+
+The 127 pan setting for the B sound will cause that pitch to be placed in the far right of the stereo image of the rhythm performance.
+
+An octave number followed by a comma followed by a pitch name identifies the pitch of the chosen instrument that will be used to perform that drum sound in that voice of the rhythm ensemble.
+
+In this example, the 'O' sound will be played using a db pitch in the second octave of the chosen instrument, the 'S' sound will be played using a g pitch in the third octave. and the 'B' sound will be played using the e pitch of the second octave.
+
+
+
+
+
+
+
 
 
  
