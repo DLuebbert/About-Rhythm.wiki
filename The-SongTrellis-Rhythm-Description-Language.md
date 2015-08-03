@@ -184,13 +184,13 @@ with every 'One' in the sequence emphasized, specifies exactly where in the rhyt
 When a rhythm is described additively, its additive partitioning is always recorded within a numbered bracket, which records the number of beats the partitioning is stretched over.
  
 Example: 
-- **rhythm=6[2+3+3+3+2+3+2+4+2**
+- **[rhythm=6[2+3+3+3+2+3+2+4+2]](http://www.songtrellis.com/playRhythm?bpm=96&rhythm=6[2+3+3+3+2+3+2+4+2])**
 
 describes a rhythm of 24 equally spaced subdivisions stretched over 6 beats. 
 
 Example:
 
-- **rhythm=4[7+1+6+2+5+3+4+4]**
+- **[rhythm=4[7+1+6+2+5+3+4+4]](http://www.songtrellis.com/playRhythm?bpm=84&rhythm=4[7+1+6+2+5+3+4+4])**
 describes a rhythm of 32 equally spaced subdivisions stretched over 4 beats. 
 
   
