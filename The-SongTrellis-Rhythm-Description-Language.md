@@ -79,7 +79,9 @@ Or substituting the word click to show that a rest has clicked past in the patte
 
 Repeating this phrase, pronouncing each word at a fixed rate, mantra-like,  and nodding your head for the capitalized words in the phrase to mark the beginnings of beats in the pattern, by wrapping back from the last Tone to the first Tone of the pattern without altering your tempo of pronunciation, you can sense the length and feeling of the rhythm and can memorize the sequence and timing of the specific drum hits used in the pattern.   
 
-Now lets try an example where the subdivision scheme varies between beats. In such rhythms, the rate of subdivisions passing in the rhythm is no longer fixed throughout the rhythm. Instead, whenever the subdivision count for beats varies, there is a momentary sensation of the rhythm speeding or slowing between the beats where the subdivision count varies. 
+**Now lets try an example where the subdivision scheme varies between beats.**
+
+In such rhythms, the rate of subdivisions passing in the rhythm is no longer fixed throughout the rhythm. Instead, whenever the subdivision count for beats varies, there is a momentary sensation of the rhythm speeding or slowing between the beats where the subdivision count varies. 
 
 When the rhythm 
 
@@ -91,7 +93,7 @@ To successfully perform such a rhythm, a drummer would have to feel how the subd
 
 It takes a great deal of practice to internalize this feeling and make the rhythm performance flow. Fortunately, computer software that can perform and animate this notation can ease the labor of gaining intuition that allows one to pre-hear and perform this type of pattern, where the subdivision count varies within a pattern.
 
-**It's possible to generalize the idea of changing the flow of subdivisions within a rhythm across other boundaries within a pattern. **
+**It's possible to generalize the idea of changing the flow of subdivisions within a rhythm across other boundaries within a pattern.**
 
 Instead of changing subdivision flow only at a beat boundary, it's possible to slow down or speed up across the span of several beats or across the time of a single subdivision or group of subdivisions within a rhythm. 
 
