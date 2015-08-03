@@ -13,19 +13,19 @@ and a '0' serves as an instruction to rest for the duration of one beat subdivis
 
 The string 11011 would tell a drummer (or the Play Rhythm service) to subdivide a beat into 5 equal subdivisions since there are 5 unique symbols in the description string. 
 
-For this example, a single generic rhythm hits would be sounded at the beginnings of subdivisions 1 and 2, subdiv 3 would pass as a rest and then hits would be sounded again for subdivisions 4 and 5. 
+For this example, a single generic rhythm hit would be sounded at the beginnings of subdivisions 1 and 2, subdiv 3 would pass as a rest and then hits would be sounded again for subdivisions 4 and 5. 
 
-When a beat description is written to describe the precise sequence of drum sounds that a drummer or the service is to perform across the subdivisions of a beat, a different symbol alphabet is used to describe those sounds. 
+When a beat description is written to describe the precise sequence of drum sounds that a drummer or the service is to perform across the subdivisions of a beat, **a different symbol alphabet** is used to describe those sounds. 
 
 For the purpose of describing folkloric rhythms, the three most important rhythm symbols for precise description are:
 
 **B (to specify a Bass hit)**, 
  
-**O (to specify the Tone hit of a hand drum, which is produced by striking the outside rim of the drum with fingers to produce the tone).**  and
+**O (to specify the Tone hit of a hand drum, which is produced by striking the Outside rim of the drum with fingers to produce the tone).**  and
 
 **S (to specify the Slap sound that hand drummers make to make an abruptly louder accentuated sound to punctuate a pattern)**
 
-Because of the visual similarity between the '0' symbol used to describe rests in generic patterns and 'O',the tone symbol used to specify a specific set of performance sounds in a rhythm, the '*' symbol is used to represent a rest subdivision when specific drum sounds are specified in a rhythm. 
+Because of the visual similarity between the '0' symbol used to describe rests in generic patterns and 'O',the tone symbol used to specify a specific set of performance sounds in a rhythm, the '*' symbol is used to represent a rest subdivision when specific drum sounds are specified for a rhythm. 
 
 Other symbols that are predefined in the language are:
 
