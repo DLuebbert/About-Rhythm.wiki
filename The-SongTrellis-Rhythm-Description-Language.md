@@ -99,14 +99,14 @@ By writing an integer count of beats in front of square bracket pair, and then w
 
 For example
 
-4[11-1111-111]-011-101
+[4[11-1111-111]-011-101](http://www.songtrellis.com/playRhythm?bpm=50&rhythm=4[11-1111-111]-011-101)
 
 would cause the three beat pattern 11-1111-111 to be stretched uniformly to fit within the time of four beats of the given six beat pattern. 
 
 If the prefixed beat count is omitted from a bracketed specification, that tells the Play Rhythm service to squeeze whatever pattern is written between the brackets within the time of a single beat of the rhythm. 
 
 The rhythm 
-011-[11-1111-111]-101
+[011-[11-1111-111]-101](http://www.songtrellis.com/playRhythm?bpm=50&rhythm=011-[11-1111-111]-101)
 
 compresses the 11-1111-111 pattern so that it entirely plays within the time of the second beat of the rhythm.
 
