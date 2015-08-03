@@ -68,7 +68,7 @@ The verbal interpretation of the pattern for this instance would be
 
 Or substituting the word click to show that a rest has clicked past in the pattern during its performance, O*O-*BS-*O*-S*O could be verbally rendered as
 
-Tone-click-Tone-click-Bass-Slap-click-Tone-click-Slap-click-Tone
+**Tone**-click-Tone-**click**-Bass-Slap-**click**-Tone-click-**Slap**-click-Tone
 
 Repeating this phrase, by leading from that last Tone back to the first Tone of the pattern at a fixed rate, mantra-like, you can sense the feeling of the rhythm and can memorize the sequence and timing of the specific drum hits used in the pattern.   
 
