@@ -99,7 +99,7 @@ In such rhythms, the rate of subdivisions passing in the rhythm is no longer fix
 
 When the rhythm 
 
-[111-1111-1111-111-1111](http://www.songtrellis.com/playRhythm?bpm=72&rhythm=111-1111-1111-111-1111) (click link to perform)
+- [111-1111-1111-111-1111](http://www.songtrellis.com/playRhythm?bpm=72&rhythm=111-1111-1111-111-1111) (click link to perform)
 
 is performed, beats 1 and 4 are subdivided three times, and beats 2, 3, and five are subdivided four times. 
 
@@ -117,14 +117,14 @@ By writing an integer count of beats in front of square bracket pair, and then w
 
 For example
 
-[4[11-1111-111]-011-101](http://www.songtrellis.com/playRhythm?bpm=50&rhythm=4[11-1111-111]-011-101)
+- [4[11-1111-111]-011-101](http://www.songtrellis.com/playRhythm?bpm=50&rhythm=4[11-1111-111]-011-101) (click link to perform)
 
 would cause the three beat pattern 11-1111-111 to be stretched uniformly to fit within the time of four beats of the given six beat pattern. 
 
 If the prefixed beat count is omitted from a bracketed specification, that tells the Play Rhythm service to squeeze whatever pattern is written between the brackets within the time of a single beat of the rhythm. 
 
 The rhythm 
-[011-[11-1111-111]-101](http://www.songtrellis.com/playRhythm?bpm=50&rhythm=011-[11-1111-111]-101)
+- [011-[11-1111-111]-101](http://www.songtrellis.com/playRhythm?bpm=50&rhythm=011-[11-1111-111]-101) (click link to perform)
 
 compresses the 11-1111-111 pattern so that it entirely plays within the time of the second beat of the rhythm.
 
@@ -135,13 +135,13 @@ There is an ambiguity in rhythm descriptions between yiewing a '1' symbol as a g
 
 The spec
 
-[4[1111111]](http://www.songtrellis.com/playRhythm?bpm=60&rhythm=4[1111111])
+- [4[1111111]](http://www.songtrellis.com/playRhythm?bpm=60&rhythm=4[1111111]) (click link to perform)
 
 would cause a septuplet (seven evenly spaced hits) to be performed while four beats of the rhythm tick past. 
 
 Similarly, the spec
 
-[3[11111]](http://www.songtrellis.com/playRhythm?bpm=60&rhythm=3[11111])
+- [3[11111]](http://www.songtrellis.com/playRhythm?bpm=60&rhythm=3[11111]) (click link to perform)
 
 would stretch 5 equally spaced hits across a cycle of three beats of the rhythm
 
@@ -149,7 +149,7 @@ would stretch 5 equally spaced hits across a cycle of three beats of the rhythm
 
 In this complicated rhythm
 
-[_2[111]11-111](http://www.songtrellis.com/playRhythm?rhythm=_2[111]11-111&bpm=60&sound1=1&fAnimateRhythm=1&fClickTrack=1)
+- [_2[111]11-111](http://www.songtrellis.com/playRhythm?rhythm=_2[111]11-111&bpm=60&sound1=1&fAnimateRhythm=1&fClickTrack=1) (click link to perform)
 
 a triplet is stretched over the first two of the four subdivisions of the first beat of the rhythm pattern.
 
@@ -159,7 +159,7 @@ To play a rhythm ensemble consisting of any number of rhythm parts it is only ne
 
 For example, the notation
 
-[rhythm=B\*\*O-O\*\*\*-B\*\*O-O\*\*\*-B\*\*O-O\*\*B-\*B\*O-O\*\*\*,BBB\*-OOOB-\*B\*O-\*OO\*-BBB\*-OOOB-\*B\*O-OO\*S,S\*S\*-OO\*S-\*S\*S-OO\*\*-S\*S\*-OO\*S-\*S\*S-OO\*\*](http://www.songtrellis.com/playRhythm?rhythm=B**O-O***-B**O-O***-B**O-O**B-*B*O-O***,BBB*-OOOB-*B*O-*OO*-BBB*-OOOB-*B*O-OO*S,S*S*-OO*S-*S*S-OOO*-S*S*-OO*S-*S*S-OOO*&bpm=60&sound1=1&fAnimateRhythm=1&fClickTrack=1)
+- [rhythm=B\*\*O-O\*\*\*-B\*\*O-O\*\*\*-B\*\*O-O\*\*B-\*B\*O-O\*\*\*,BBB\*-OOOB-\*B\*O-\*OO\*-BBB\*-OOOB-\*B\*O-OO\*S,S\*S\*-OO\*S-\*S\*S-OO\*\*-S\*S\*-OO\*S-\*S\*S-OO\*\*](http://www.songtrellis.com/playRhythm?rhythm=B**O-O***-B**O-O***-B**O-O**B-*B*O-O***,BBB*-OOOB-*B*O-*OO*-BBB*-OOOB-*B*O-OO*S,S*S*-OO*S-*S*S-OOO*-S*S*-OO*S-*S*S-OOO*&bpm=60&sound1=1&fAnimateRhythm=1&fClickTrack=1) (click link to perform)
 
 performs a three part samba rhythm.
 
