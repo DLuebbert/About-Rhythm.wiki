@@ -1,4 +1,4 @@
-The SongTrellis Rhythm Description Language is a means of notating rhythm patterns so that printable drummer's box notation can be displayed, which can be performed and animated by the [Play Rhythm service](http://www.songtrellis.com/playRhythm) on the [SongTrellis website](http://www.songtrellis.com)
+The SongTrellis Rhythm Description Language is a means of notating rhythm patterns so that printable drummer's box notation can be displayed by the [Play Rhythm service](http://www.songtrellis.com/playRhythm) on the [SongTrellis website](http://www.songtrellis.com), which can be performed and animated within a web page an [appropriate MIDI player plug-in](http://jazz-soft.net/download/Jazz-Plugin/) is installed on web browsers that access the service
 
 The rhythm parameters that are passed to the Play Rhythm service, as the payload of the 'rhythm=' parameter of the URLs that Play Rhythm responds to, are notated using this language. 
 
