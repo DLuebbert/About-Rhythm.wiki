@@ -116,6 +116,6 @@ We can audition different kinds of polyrhythmic rhythm feelings where subdivisio
 
 The spec
 
-[4[1111111]](http://www.songtrellis.com/playRhythm?bpm=60?rhythm=4[1111111])
+[4[1111111]](http://www.songtrellis.com/playRhythm?bpm=60&rhythm=4[1111111])
 
 would cause a septuplet (seven evenly spaced hits) to be performed while four beats of the rhythm tick past. 
