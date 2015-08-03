@@ -49,6 +49,18 @@ H - for the high tone of a two tone bell
 
 SongTrellis's Play Rhythm service plays predefined MIDI sounds to perform any of the symbols that it recognizes. It's possible to send parameters to the Play Rhythm service to change these preset performance sounds. 
 
+The famous drum teacher Olatunji used an alternate set of symbols to describe both the pitch and accentuation of the hits in a drum rhythm. These Olatunji symbols may also be used to specify drum sounds for the parts of a PlayRhythm URL.
+
+Olatunji's drum sound alphabet included
+
+G - for Gun (Bass hit produced by the strong hand)
+D - for Dun (Bass hit produced by the weaker hand)
+g - for Go (Tone hit produced by the strong hand)
+d - for Do (Tone hit produced by then weaker hand)
+p - for Pa (Slap produced by the strong hand)
+t - for Ta (Slap produced by the weaker hand)
+
+
 **The boundaries between beats in a pattern are marked using the '-' (hyphen) symbol.**
 
 The rhythm pattern descriptor 
