@@ -16,7 +16,7 @@ If a Play Rhythm was submitted without a rhythm= parameter, a new rhythm descrip
 
 playRhythm URLs could be emailed or posted as links on web pages to share or publicize a rhythm. 
 
-  **2) The atomic symbols used in the language would be the usual alphanumeric symbols that hand drummers already use to represent hits and rests within a rhythm when they create hand drummers box notation to describe a rhythm (B,O,S,M,H,T,X,So,Ss,r and *).** 
+  **2) The atomic symbols used in the language would be the usual alphanumeric symbols that hand drummers already use to represent hits and rests within a rhythm when they create hand drummers box notation to describe a rhythm (B,O,S,M,H,T,X,So,Ss,r and *). Also wanted to be able to use the Olatunji drum sound alphabet: G,D,g,d,p,t** 
 
 These symbols correspond to the different kinds of percussion sounds that drummers can produce during one hit of a rhythm.
 
