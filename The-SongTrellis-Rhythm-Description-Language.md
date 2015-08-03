@@ -1,12 +1,12 @@
 The SongTrellis Rhythm Description Language is a means of notating rhythm patterns so that they can be performed and animated by the [Play Rhythm service](http://www.songtrellis.com/playRhuythm) on the [SongTrellis website](http://www.songtrellis.com)
 
-The rhythm parameters that are passed to the PlayRhythm service are notated using this language. 
+The rhythm parameters that are passed to the Play Rhythm service, as the payload of the 'rhythm=' parameter of the URLs that Play Rhythm responds to, are notated using this language. 
 
-To describe rhythms using this language language, a rhythm pattern, a single part that is to be performed by a solo drummer or by a drummer performing a single rhythm voice within an ensemble, is considered to consist of a sequence of beats of equal duration. The number of beats for a rhythm pattern may vary.  
+To describe rhythms using this language language, a rhythm pattern (a single part that is to be performed by a solo drummer or by a drummer performing a single rhythm voice within an ensemble) is considered to consist of a sequence of beats of equal duration. The number of beats for a rhythm pattern may vary.  
 
 Each beat within a pattern may be subdivided any number of times. The subdivision count that subdivides a particular beat can differ from that used for any other beat of the pattern. 
 
-A beat description consists of a string built from an alphabet of alphanumeric symbols, which describe the drum hits or rests that are to be performed for each beat subdivision. 
+**A beat description consists of a string built from an alphabet of alphanumeric symbols, which describe the drum hits or rests that are to be performed for each beat subdivision.** 
 
 When a rhythm description is used to describe a rhythm generically, describing only the pattern of hits or rests in a rhythm, the symbol '1' serves as an instruction to make a hit for one subdivision of the beat
 and a '0' serves as an instruction to rest for the duration of one beat subdivision. 
@@ -40,11 +40,35 @@ H - for the high tone of a two tone bell
 
 SongTrellis's Play Rhythm service plays predefined MIDI sounds to perform any of the symbols that it recognizes. It's possible to send parameters to the Play Rhythm service to change these preset performance sounds. 
 
-The boundaries between beats in a pattern are marked using the '-' (hyphen) symbol.
+**The boundaries between beats in a pattern are marked using the '-' (hyphen) symbol.**
 
 The rhythm pattern descriptor 
 
-1011-0101-0111-0111
+**1011-0101-0111-0111**
 
-would tell a drummer or the Play Rhythm service to perform a four beat pattern in a loop, with every beat of the pattern divided 4 times
+would tell a drummer or the Play Rhythm service to perform a four beat pattern in a loop, with every beat of the pattern divided 4 times. Using this subdivision scheme, the duration of each of the 16 subdivisions of the rhythm will be equal throughout the pattern. 
+
+Scanning from left to right, saying Hit when a '1' is encountered and Rest when a '0 is encountered in the description, a performer could verbally interpret the sequence 1011-0101-0111-0111 by speaking out loud the phrase
+
+**Hit**-Rest-Hit-Hit-**Rest**-Hit-Rest-Hit-**Rest**-Hit-Hit-Hit-**Rest**-Hit-Hit-Hit
+
+pronouncing each word of the phrase at a constant speed. To sense where the beat lays in this pattern, the performer would nod their head for each of the bolded words in the rendering to mark the start of each beat of the pattern  
+
+By making a hit of their choice on their drum, when ever they say 'Hit' they will perform the pattern that is specified by the character string 1011-0101-0111-0111
+
+The rhythm pattern
+
+O*O-*BS-*O*-S*O
+
+would instruct a drummer to perform a four beat pattern with each beat divided by three, using the Tone, Bass and Slap hand drum sounds.
+
+The verbal interpretation of the pattern for this instance would be
+
+**Tone**-Rest-Tone-**Rest**-Bass-Slap-**Rest**-Tone-Rest-**Slap**-Rest-Tone
+
+Or substituting the word click to show that a rest has clicked past in the pattern during its performance, O*O-*BS-*O*-S*O could be verbally rendered as
+
+Tone-click-Tone-click-Bass-Slap-click-Tone-click-Slap-click-Tone
+
+Repeating this phrase, by leading from that last Tone back to the first Tone of the pattern at a fixed rate, mantra-like, you can sense the feeling of the rhythm and can memorize the sequence and timing of the specific drum hits used in the pattern.   
 
