@@ -168,3 +168,21 @@ If the number of beats and subdivisions of beats matches for each of the rhythm 
 If there is a mismatch in beat or subdivision count in the rhythm, Play Rhythm will not be able to adequately animate that rhythm combination, and because of that will not automatically play the rhythm track that it generates. Instead the user will have to press the Play Rhythm button on the web page to hear the generated music. 
 
 **Additive representation of rhythms**
+
+Any rhythm consisting of a sequence of equal duration subdivisions can be described as a sequence of groups that consist of an initial hit plus any following rest subdivisions. Each such groupings can be described by their integer size. The 
+
+Such a sequence can be notated as a multi-term addition where each term describes the size of each group within the rhythm
+Rhythms can also be described generically (without specifying specific drum sound orchestrations) by specifying the distances within a rhythm that must be travelled to reach the net hit of the rhythm, expressing the pattern of distances passed as a sum of integers
+
+Example: 
+ rhythm=2+3+3+3+2+3+2+4+2
+
+describes a rhythm of 24 equally spaced subdivisions, that begins with a hit in the first subdivision. You may visit the next hit in the rhythm by counting 2 subdivisions to the right, counting the last hit and all of the empty rest subdivisions skipped to reach the next hit in the third subdivision of the rhythm.
+
+The boundaries in front of the remaining hits of the rhythm can be reached by skipping in sequence 3,3,3,2,3,2,4, and 2 subdivisions to the right in the rhythm. 
+
+Example:
+
+rhythm=7+1+6+2+5+3+4+4 
+
+  
