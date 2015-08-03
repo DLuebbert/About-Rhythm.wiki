@@ -1,5 +1,5 @@
 I intend that this WIKI will document an ever increasing proportion of what I and others know about 
-- **[notating, performing and sharing rhythms for the web](https://github.com/DLuebbert/About-Rhythm/wiki/Notating,-performing-and-sharing-rhythms-for-the-web)** 
+- **[notating, performing and sharing rhythms via the web](https://github.com/DLuebbert/About-Rhythm/wiki/Notating,-performing-and-sharing-rhythms-for-the-web)** 
 - **inventing original rhythms**
 - **analyzing and understanding rhythms**
 - **learning and performing rhythms** and 
