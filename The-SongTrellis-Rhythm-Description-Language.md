@@ -169,13 +169,23 @@ If there is a mismatch in beat or subdivision count in the rhythm, Play Rhythm w
 
 **Additive representation of rhythms**
 
-Any rhythm consisting of a sequence of equal duration subdivisions can be described as a sequence of groups that consist of an initial hit plus any following rest subdivisions. Each such groupings can be described by their integer size. The 
+Any rhythm consisting of a sequence of equal duration subdivisions can be described as a sequence of groups, which consist of an initial hit taken together with any rest subdivisions that follow that hit. Any such group can be described by its group size. The total partition of the rhythm into its constituent groups can be recorded as a multi-term sum of integers, where each term records the size of its respective group. 
 
-Such a sequence can be notated as a multi-term addition where each term describes the size of each group within the rhythm
-Rhythms can also be described generically (without specifying specific drum sound orchestrations) by specifying the distances within a rhythm that must be travelled to reach the net hit of the rhythm, expressing the pattern of distances passed as a sum of integers
+Equivalently, the sequence of groups that partition the rhythm can be recorded as a vector of group sizes which records the sizes of the groups that are encountered as the rhythm is performed from its first subdivision until its last.
+
+It's extremely easy to translate either the sum or vector representation of the group sequence into the actual pattern of hits of the rhythm, by counting from 1 up to the group size, for each group in the sequence, and making a drum hit whenever the word 'one' is pronounced during the counting operation. 
+
+If the partitioning of the rhythm is 3+3+2+2+4+2, a verbal translation of the pattern into the phrase
+
+**One**-Two-Three-**One**-Two-Three-**One**-Two-**One**-Two-**One**-Two-Three-Four-**One**-Two
+
+with every 'One' in the sequence emphasized, specifies exactly where in the rhythm pattern hits should be made.
+
+ 
+
 
 Example: 
- rhythm=2+3+3+3+2+3+2+4+2
+ rhythm=6[2+3+3+3+2+3+2+4+2]
 
 describes a rhythm of 24 equally spaced subdivisions, that begins with a hit in the first subdivision. You may visit the next hit in the rhythm by counting 2 subdivisions to the right, counting the last hit and all of the empty rest subdivisions skipped to reach the next hit in the third subdivision of the rhythm.
 
