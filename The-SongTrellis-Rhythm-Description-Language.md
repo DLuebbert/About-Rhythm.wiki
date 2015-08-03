@@ -65,7 +65,7 @@ Olatunji's drum sound alphabet included
 
 The rhythm pattern descriptor 
 
-**[1011-0101-0111-0111](http://www.songtrellis.com/playRhythm?bpm=72&rhythm=1011-0101-0111-0111)**
+- **[1011-0101-0111-0111](http://www.songtrellis.com/playRhythm?bpm=72&rhythm=1011-0101-0111-0111)** (click link to perform)
 
 would tell a drummer or the Play Rhythm service to perform a four beat pattern in a loop, with every beat of the pattern divided 4 times. Using this subdivision scheme, the duration of each of the 16 subdivisions of the rhythm will be equal throughout the pattern. 
 
@@ -79,7 +79,7 @@ By making a hit of their choice on their drum, when ever they say 'Hit' they wil
 
 The rhythm pattern
 
-[O\*O-\*BS-\*O\*-S\*O](http://www.songtrellis.com/playRhythm?bpm=60&rhythm=O*O-*BS-*O*-S*O)
+- [O\*O-\*BS-\*O\*-S\*O](http://www.songtrellis.com/playRhythm?bpm=60&rhythm=O*O-*BS-*O*-S*O) (click link to perform)
 
 would instruct a drummer to perform a four beat pattern with each beat divided by three, using the Tone, Bass and Slap hand drum sounds.
 
@@ -99,7 +99,7 @@ In such rhythms, the rate of subdivisions passing in the rhythm is no longer fix
 
 When the rhythm 
 
-[111-1111-1111-111-1111](http://www.songtrellis.com/playRhythm?bpm=72&rhythm=111-1111-1111-111-1111)
+[111-1111-1111-111-1111](http://www.songtrellis.com/playRhythm?bpm=72&rhythm=111-1111-1111-111-1111) (click link to perform)
 
 is performed, beats 1 and 4 are subdivided three times, and beats 2, 3, and five are subdivided four times. 
 
