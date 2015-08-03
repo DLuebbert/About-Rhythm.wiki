@@ -138,3 +138,7 @@ In this complicated rhythm
 [_2[111]11-111](http://www.songtrellis.com/playRhythm?rhythm=_2[111]11-111&bpm=60&sound1=1&fAnimateRhythm=1&fClickTrack=1)
 
 a triplet is stretched over the first two of the four subdivisions of the first beat of the rhythm pattern.
+
+**Play Multi-voice Rhythms**
+
+To play a rhythm ensemble consisting of any number of rhythm parts it is only necessary to place a comma delimiter between each of the separate rhythm specifications for the parts.
