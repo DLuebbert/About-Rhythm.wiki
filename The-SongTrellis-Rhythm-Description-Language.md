@@ -145,6 +145,6 @@ To play a rhythm ensemble consisting of any number of rhythm parts it is only ne
 
 For example, the notation
 
-[rhythm=B**O-O***-B**O-O***-B**O-O**B-*B*O-O***,BBB*-OOOB-*B*O-*OO*-BBB*-OOOB-*B*O-OO*S,S*S*-OO*S-*S*S-OO**-S*S*-OO*S-*S*S-OO**](http://www.songtrellis.com/playRhythm?rhythm=B**O-O***-B**O-O***-B**O-O**B-*B*O-O***,BBB*-OOOB-*B*O-*OO*-BBB*-OOOB-*B*O-OO*S,S*S*-OO*S-*S*S-OO**-S*S*-OO*S-*S*S-OO**&bpm=60&sound1=1&fAnimateRhythm=1&fClickTrack=1)
+[rhythm=B\*\*O-O\*\*\*-B\*\*O-O\*\*\*-B\*\*O-O\*\*B-\*B\*O-O\*\*\*,BBB\*-OOOB-\*B\*O-\*OO\*-BBB\*-OOOB-\*B\*O-OO\*S,S\*S\*-OO\*S-\*S\*S-OO\*\*-S\*S\*-OO\*S-\*S\*S-OO\*\*](http://www.songtrellis.com/playRhythm?rhythm=B**O-O***-B**O-O***-B**O-O**B-*B*O-O***,BBB*-OOOB-*B*O-*OO*-BBB*-OOOB-*B*O-OO*S,S*S*-OO*S-*S*S-OO**-S*S*-OO*S-*S*S-OO**&bpm=60&sound1=1&fAnimateRhythm=1&fClickTrack=1)
 
 performs a three part samba rhythm.
