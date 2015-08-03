@@ -30,12 +30,19 @@ Because of the visual similarity between the '0' symbol used to describe rests i
 Other symbols that are predefined in the language are:
 
 H - Heel tone
+
 T - Touch
+
 M - Muffled tone
+
 So - Tone sound produced using a stick
+
 Ss - Sound produced by striking the drum side with a stick
+
 X - for an undifferentiated bell sound
+
 L - for the low tone of a two tone bell
+
 H - for the high tone of a two tone bell
 
 SongTrellis's Play Rhythm service plays predefined MIDI sounds to perform any of the symbols that it recognizes. It's possible to send parameters to the Play Rhythm service to change these preset performance sounds. 
@@ -70,5 +77,4 @@ Or substituting the word click to show that a rest has clicked past in the patte
 
 **Tone**-click-Tone-**click**-Bass-Slap-**click**-Tone-click-**Slap**-click-Tone
 
-Repeating this phrase, by leading from that last Tone back to the first Tone of the pattern at a fixed rate, mantra-like, you can sense the feeling of the rhythm and can memorize the sequence and timing of the specific drum hits used in the pattern.   
-
+Repeating this phrase, pronouncing each word at a fixed rate, mantra-like,  and nodding your head for the capitalized words in the phrase to mark the beginnings of beats in the pattern, by wrapping back from the last Tone to the first Tone of the pattern without altering your tempo of pronunciation, you can sense the length and feeling of the rhythm and can memorize the sequence and timing of the specific drum hits used in the pattern.   
