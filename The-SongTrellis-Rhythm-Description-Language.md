@@ -110,3 +110,12 @@ The rhythm
 
 compresses the 11-1111-111 pattern so that it entirely plays within the time of the second beat of the rhythm.
 
+There is an ambiguity in rhythm descriptions between yiewing a '1' symbol as a generic rhythm hit spec and treating it as a digit within an integer beat count that precedes a square bracketed rhythm spec. When a '1' or '0' functions as a digit within a bracketed pattern beat count, we prefix that beat count with a ^ (care) symbol to show that we are using the written integer as a beat count. 
+
+We can audition different kinds of polyrhythmic rhythm feelings where subdivisions within the rhythm flow independently from the rhythms beat sequence, by using bracketed specifications.
+
+The spec
+
+[4[1111111]](http://www.songtrellis.com/playRhythm?bpm=60?rhythm=4[1111111])
+
+would cause a septuplet (seven evenly spaced hits) to be performed while four beats of the rhythm tick past. 
