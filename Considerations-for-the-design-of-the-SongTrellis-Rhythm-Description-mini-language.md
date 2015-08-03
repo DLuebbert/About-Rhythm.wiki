@@ -76,22 +76,22 @@ The rhythm  pattern string [100-010-001-000](http://www.songtrellis.com/playRhyt
 
 which tells the drummer to make a sound every fourth square.
 
-**6) Multi-beat rhythm patterns can be scaled down to fit within the time of a single beat by square bracketing them
+**6) Multi-beat rhythm patterns can be scaled down to fit within the time of a single beat by square bracketing them **
 
 Example: <a href="http://www.songtrellis.com/playRhythm?rhythm=SOOB-[BOB-BOOB]-BB0&fClickTrack=1&bpm=50">SOOB-[BOB-BOOB]-BB0</a> specifies a three beat pattern. The first beat is subdivided 4 times. The second beat is subdivided into two equal parts, the first half which is subdivided 3 times and the second half is subdivided 4 times. The third beat is subdivided 3 times.
 
-**6) Multi-beat patterns would be scaled  to fit over the duration of any number of beats by placing a positive integer value in front of the left bracket. That integer specifies the number of beats over which to stretch the pattern**
+**7) Multi-beat patterns would be scaled  to fit over the duration of any number of beats by placing a positive integer value in front of the left bracket. That integer specifies the number of beats over which to stretch the pattern**
 
 Example: <a href="http://www.songtrellis.com/playRhythm?rhythm=SOOB-3[BOB-BOOB]-BB0&fClickTrack=1&bpm=50">SOOB-3[BOB-BOOB]-BB0</a> specifies a five beat pattern. The bracketed pattern is to be stretched over beats two, three and four of the rhythm, with the first half of that duration subdivided three times to play the hit sequence BOB and the second half of the three beat duration subdivided four times to play the hit sequence BOOB.
 
-**7) A bracketed symbol string within a beat would scale the bracketed pattern down to play within the duration of a single hit of the pattern outside of the brackets**
+**8) A bracketed symbol string within a beat would scale the bracketed pattern down to play within the duration of a single hit of the pattern outside of the brackets**
 
 Example:
  <a href="http://www.songtrellis.com/playRhythm?rhythm=1[111-11]-011&bpm=60&fClickTrack=1">1[111-11]-011</a>
 
  would scale the bracketed pattern 111-11 to play within the time of the second half of the first beat of the larger pattern 
 
-**8) Bracketed rhythm patterns within a beat would be scaled to fit within the duration of more than one hit of in a rhythm by preceding the left bracket with an integer value that specifies the number of beat subdivisions over which the pattern should be stretched.**
+**9) Bracketed rhythm patterns within a beat would be scaled to fit within the duration of more than one hit of in a rhythm by preceding the left bracket with an integer value that specifies the number of beat subdivisions over which the pattern should be stretched.**
 
 Example:
 
@@ -99,12 +99,12 @@ Example:
 
 The first beat of this pattern would be subdivided five times and the pattern 111-11 would be stretched to bit within the time of the second through fifth subdivisions of beat 1, with a 1 hit to be played within the first subdivision of the beat. 
 
-**9) It should be possible to write a rhythm specification that can realize any rhythm that can be notated using standard music notation. By stretching single hits or rests over one or more beat subdivisions or a chosen number of beats, the rhythmic proportions of any rhythm that can be specified using normal music notation should be able to be reproduced using this notation**
+**10) It should be possible to write a rhythm specification that can realize any rhythm that can be notated using standard music notation. By stretching single hits or rests over one or more beat subdivisions or a chosen number of beats, the rhythmic proportions of any rhythm that can be specified using normal music notation should be able to be reproduced using this notation**
 
 Example:
 <a href="http://www.songtrellis.com/playRhythm?rhythm=2[1]_5[1]_4[1]_3[1]_2[1]&bpm=130&fClickTrack=1">_2[1]_5[1]_4[1]_3[1]_2[1]</a>
 
-**10) It should be possible to describe a rhythm that contains any number of independent voices, in order to simulate the sound of a drum orchestra whose members each play an independent rhythm.**
+**11) It should be possible to describe a rhythm that contains any number of independent voices, in order to simulate the sound of a drum orchestra whose members each play an independent rhythm.**
 
  Rhythm specifications that are delimited by commas, each specify an independent rhythm that is performed in synchrony with the other rhythms in a rhythm ensemble.
 
