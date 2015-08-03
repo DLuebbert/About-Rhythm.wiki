@@ -2,9 +2,7 @@ The SongTrellis Rhythm Description Language is a means of notating rhythm patter
 
 The rhythm parameters that are passed to the PlayRhythm service are notated using this language. 
 
-To describe rhythms using this language language, a rhythm pattern, a part that is to be performed by a single solo drummer or a drummer playing a single rhythm voice in an ensemble, is considered to consist of a variable length sequence of beats. 
-
-Each of the beats of a pattern last for a fixed duration. 
+To describe rhythms using this language language, a rhythm pattern, a single part that is to be performed by a solo drummer or by a drummer performing a single rhythm voice within an ensemble, is considered to consist of a sequence of beats of equal duration. The number of beats for a rhythm pattern may vary.  
 
 Each beat within a pattern may be subdivided any number of times. The subdivision count that subdivides a particular beat can differ from that used for any other beat of the pattern. 
 
@@ -20,8 +18,33 @@ For this example, a single generic rhythm hits would be sounded at the beginning
 When a beat description is written to describe the precise sequence of drum sounds that a drummer or the service is to perform across the subdivisions of a beat, a different symbol alphabet is used to describe those sounds. 
 
 For the purpose of describing folkloric rhythms, the three most important rhythm symbols for precise description are:
- **B (to specify a Bass hit)**, 
+
+**B (to specify a Bass hit)**, 
  
 **O (to specify the Tone hit of a hand drum, which is produced by striking the outside rim of the drum with fingers to produce the tone).**  and
 
 **S (to specify the Slap sound that hand drummers make to make an abruptly louder accentuated sound to punctuate a pattern)**
+
+Because of the visual similarity between the '0' symbol used to describe rests in generic patterns and 'O',the tone symbol used to specify a specific set of performance sounds in a rhythm, the '*' symbol is used to represent a rest subdivision when specific drum sounds are specified in a rhythm. 
+
+Other symbols that are predefined in the language are:
+
+H - Heel tone
+T - Touch
+M - Muffled tone
+So - Tone sound produced using a stick
+Ss - Sound produced by striking the drum side with a stick
+X - for an undifferentiated bell sound
+L - for the low tone of a two tone bell
+H - for the high tone of a two tone bell
+
+SongTrellis's Play Rhythm service plays predefined MIDI sounds to perform any of the symbols that it recognizes. It's possible to send parameters to the Play Rhythm service to change these preset performance sounds. 
+
+The boundaries between beats in a pattern are marked using the '-' (hyphen) symbol.
+
+The rhythm pattern descriptor 
+
+1011-0101-0111-0111
+
+would tell a drummer or the Play Rhythm service to perform a four beat pattern in a loop, with every beat of the pattern divided 4 times
+
