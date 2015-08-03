@@ -35,6 +35,8 @@ T - Touch
 
 M - Muffled tone
 
+r - rim strike with single finger
+
 So - Tone sound produced using a stick
 
 Ss - Sound produced by striking the drum side with a stick
