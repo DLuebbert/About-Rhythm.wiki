@@ -14,11 +14,13 @@ Example: rhythm=101-111-010-000
 
 Example: rhythm=O\*S-OBO-\*S\*-\*\*\* 
 
-      will notate and play the rhythm specified by the notation string 'O*S-OBO-*S*-***'
+      will notate and play the rhythm specified by the notation 
+      string 'O*S-OBO-*S*-***'
 
 Example: **rhythm=1010-0101,0001-1000**
 
-      will notate and play the two beat rhythm 1010-0101 and the two beat rhythm 0001-1000 in synchrony as a rhythm ensemble
+      will notate and play the two beat rhythm 1010-0101 and the
+      two beat rhythm 0001-1000 in synchrony as a rhythm ensemble
 
 The **bpm=** parameter sets the tempo of the rhythm performance. The bpm parameter value can be an integer value within the range 1 to 999 or a floating point value within the range 1.0000 to 999.9999
 
