@@ -65,7 +65,7 @@ Olatunji's drum sound alphabet included
 
 The rhythm pattern descriptor 
 
-- **[1011-0101-0111-0111](http://www.songtrellis.com/playRhythm?bpm=72&rhythm=1011-0101-0111-0111)** (click link to perform)
+- **[1011-0101-0111-0111](http://www.songtrellis.com/playRhythm?bpm=72&rhythm=1011-0101-0111-0111)** <font size=\"-1"\>(click link to perform)</font>
 
 would tell a drummer or the Play Rhythm service to perform a four beat pattern in a loop, with every beat of the pattern divided 4 times. Using this subdivision scheme, the duration of each of the 16 subdivisions of the rhythm will be equal throughout the pattern. 
 
