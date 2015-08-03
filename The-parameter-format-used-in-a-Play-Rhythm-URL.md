@@ -12,7 +12,7 @@ Example: rhythm=101-111-010-000
   
       will perform the 101-111-010-000 rhythm
 
-**Example: rhythm=O\*S-OBO-\*S\*-\*\*\* **
+Example: rhythm=O\*S-OBO-\*S\*-\*\*\* 
 
       will notate and play the rhythm specified by the notation string 'O*S-OBO-*S*-***'
 
