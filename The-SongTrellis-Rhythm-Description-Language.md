@@ -148,3 +148,7 @@ For example, the notation
 [rhythm=B\*\*O-O\*\*\*-B\*\*O-O\*\*\*-B\*\*O-O\*\*B-\*B\*O-O\*\*\*,BBB\*-OOOB-\*B\*O-\*OO\*-BBB\*-OOOB-\*B\*O-OO\*S,S\*S\*-OO\*S-\*S\*S-OO\*\*-S\*S\*-OO\*S-\*S\*S-OO\*\*](http://www.songtrellis.com/playRhythm?rhythm=B**O-O***-B**O-O***-B**O-O**B-*B*O-O***,BBB*-OOOB-*B*O-*OO*-BBB*-OOOB-*B*O-OO*S,S*S*-OO*S-*S*S-OOO*-S*S*-OO*S-*S*S-OOO*&bpm=60&sound1=1&fAnimateRhythm=1&fClickTrack=1)
 
 performs a three part samba rhythm.
+
+If the number of beats and subdivisions of beats matches for each of the rhythm patterns of an ensemble rhythm, when the rhythm request is sent to Play Rhythm, that service will immediately perform the rhythm and animate each voice in synchrony with the rhythm track played. 
+
+If there is a mismatch in beat or subdivision count in the rhythm, Play Rhythm will not be able to adequately animate that rhythm combination, and because of that will not automatically play the rhythm track that it generates. Instead the user will have to press the Play Rhythm button to hear the music. 
