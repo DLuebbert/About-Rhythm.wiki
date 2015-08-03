@@ -91,7 +91,9 @@ To successfully perform such a rhythm, a drummer would have to feel how the subd
 
 It takes a great deal of practice to internalize this feeling and make the rhythm performance flow. Fortunately, computer software that can perform and animate this notation can ease the labor of gaining intuition that allows one to pre-hear and perform this type of pattern, where the subdivision count varies within a pattern.
 
-It's possible to generalize the idea of changing the flow of subdivisions within a rhythm across other boundaries within a pattern. Instead of changing subdivision flow only at a beat boundary, it's possible to slow down or speed up across the span of several beats or across the time of a single subdivision or group of subdivisions within a rhythm. 
+**It's possible to generalize the idea of changing the flow of subdivisions within a rhythm across other boundaries within a pattern. **
+
+Instead of changing subdivision flow only at a beat boundary, it's possible to slow down or speed up across the span of several beats or across the time of a single subdivision or group of subdivisions within a rhythm. 
 
 The Play Rhythm language can describe these kinds of rhythm variations. 
 
