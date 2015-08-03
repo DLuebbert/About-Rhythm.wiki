@@ -65,7 +65,7 @@ By making a hit of their choice on their drum, when ever they say 'Hit' they wil
 
 The rhythm pattern
 
-O*O-*BS-*O*-S*O
+O\*O-\*BS-\*O\*-S\*O
 
 would instruct a drummer to perform a four beat pattern with each beat divided by three, using the Tone, Bass and Slap hand drum sounds.
 
@@ -83,12 +83,12 @@ Now lets try an example where the subdivision scheme varies between beats. In su
 
 When the rhythm 
 
-111-1111-1111-111-1111
+[111-1111-1111-111-1111](http://www.songtrellis.com/playRhythm?bpm=72&rhythm=111-1111-1111-111-1111)
 
 is performed, beats 1 and 4 are subdivided three times, and beats 2, 3, and five are subdivided four times. 
 
 To successfully perform such a rhythm, a drummer would have to feel how the subdivision sizes change and vary the subdivision flow appropriately. 
 
-It takes a great deal of practice to internalize this feeling and make the rhythm performance flow. Fortunately, computer software that can perform and animate this notation can ease the labor of gaining intuition that allows one to pre-hear and perform this type of pattern, where the subdivision count varies within a pattern..
+It takes a great deal of practice to internalize this feeling and make the rhythm performance flow. Fortunately, computer software that can perform and animate this notation can ease the labor of gaining intuition that allows one to pre-hear and perform this type of pattern, where the subdivision count varies within a pattern.
 
 
