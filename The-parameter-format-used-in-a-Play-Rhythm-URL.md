@@ -99,7 +99,21 @@ In this example, the 'O' sound will be played using a db pitch in the second oct
 
 A stronghand= parameter will allow one to describe the accentuation pattern for a rhythm that will be included in the rhythm box notation for each voice of the rhythm. Those hits in a rhythm that are to be performed by a players stronger hand, will be displayed with an underline at the bottom of their box.
 
-The parameter value
+The stronghand= parameter value for a single voice rhythm consists of a comma delimited list of hit positions within the rhythm part that should be underlined to indicate drum hits that should be performed by the drummer's stronger hand.
+
+Example: 
+
+stronghand=1,3,4,7
+
+would specify that the first, third, fourth, and seventh drum hits that sound within that rhythm voice should be underlined in the box notation display for that single voice rhythm. 
+
+When a multi-voice ensemble rhythm is to be performed, semi-colon delimited part lists are added to the parameter to describe the accentuation of each part in the rhythm.
+
+Example:
+
+stronghand=1,3,4,7;;2,4,5
+
+would describe the accentuation of a three part rhythm. The stronghand underline will be drawn for hits 1,3,4 and 7 of the first part, no stronghold accentuation would be used for the second part, and hits 2,4 and 5 of the third part will be underlined to show its accentuation pattern. 
 
 
 
