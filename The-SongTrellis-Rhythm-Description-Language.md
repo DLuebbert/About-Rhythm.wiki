@@ -112,7 +112,8 @@ compresses the 11-1111-111 pattern so that it entirely plays within the time of 
 
 There is an ambiguity in rhythm descriptions between yiewing a '1' symbol as a generic rhythm hit spec and treating it as a digit within an integer beat count that precedes a square bracketed rhythm spec. When a '1' or '0' functions as a digit within a bracketed pattern beat count, we prefix that beat count with a ^ (care) symbol to show that we are using the written integer as a beat count. 
 
-We can audition different kinds of polyrhythmic rhythm feelings where subdivisions within the rhythm flow independently from the rhythms beat sequence, by using bracketed specifications.
+**We can audition different kinds of polyrhythmic rhythm feelings where subdivisions within the rhythm flow independently from the rhythms beat sequence, by using bracketed specifications.**
+
 
 The spec
 
@@ -126,7 +127,7 @@ Similarly, the spec
 
 would stretch 5 equally spaced hits across a cycle of three beats of the rhythm
 
-To stretch a pattern over some count of subdivisions within a beat of a rhythm, it's only necessary to write an underscore character followed by some integer number of subdivisions followed by a bracketed pattern.
+**To stretch a pattern over some count of subdivisions within a beat of a rhythm, it's only necessary to write an underscore character followed by some integer number of subdivisions followed by a bracketed pattern.**
 
 In this complicated rhythm
 
