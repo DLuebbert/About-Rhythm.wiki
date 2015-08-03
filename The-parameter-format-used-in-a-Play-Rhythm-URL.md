@@ -97,6 +97,10 @@ An octave number followed by a comma followed by a pitch name identifies the pit
 
 In this example, the 'O' sound will be played using a db pitch in the second octave of the chosen instrument, the 'S' sound will be played using a g pitch in the third octave. and the 'B' sound will be played using the e pitch of the second octave.
 
+A stronghand= parameter will allow one to describe the accentuation pattern for a rhythm that will be included in the rhythm box notation for each voice of the rhythm. Those hits in a rhythm that are to be performed by a players stronger hand, will be displayed with an underline at the bottom of their box.
+
+The parameter value
+
 
 
 
