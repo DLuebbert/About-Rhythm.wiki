@@ -119,3 +119,9 @@ The spec
 [4[1111111]](http://www.songtrellis.com/playRhythm?bpm=60&rhythm=4[1111111])
 
 would cause a septuplet (seven evenly spaced hits) to be performed while four beats of the rhythm tick past. 
+
+Similarly, the spec
+
+[3[11111]](http://www.songtrellis.com/playRhythm?bpm=60&rhythm=3[11111])
+
+would stretch 5 equally spaced hits across a cycle of three beats of the rhythm
