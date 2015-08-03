@@ -125,3 +125,11 @@ Similarly, the spec
 [3[11111]](http://www.songtrellis.com/playRhythm?bpm=60&rhythm=3[11111])
 
 would stretch 5 equally spaced hits across a cycle of three beats of the rhythm
+
+To stretch a pattern over some count of subdivisions within a beat of a rhythm, it's only necessary to write an underscore character followed by some integer number of subdivisions followed by a bracketed pattern.
+
+In this complicated rhythm
+
+[_2[111]11-111](http://www.songtrellis.com/playRhythm?rhythm=_2[111]11-111&bpm=60&sound1=1&fAnimateRhythm=1&fClickTrack=1)
+
+a triplet is stretched over the first two of the four subdivisions of the first beat of the rhythm pattern.
