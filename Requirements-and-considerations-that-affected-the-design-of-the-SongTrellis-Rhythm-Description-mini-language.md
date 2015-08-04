@@ -145,7 +145,7 @@ Other rhythms that share this base skeleton structure of 3+3+2+2+3+3 would be
 
 A different rhythm skeleton expressed additively:
 
-- [rhythm=4[2+5+4+3+2](http://www.songtrellis.com/playRhythm?rhythm=4[2+5+4+3+2]&bpm=112)
+- [rhythm=4[2+5+4+3+2]](http://www.songtrellis.com/playRhythm?rhythm=4[2+5+4+3+2]&bpm=112)
 
 Expressed using subdivided beat notation, this is the same as:
 
