@@ -112,3 +112,49 @@ When each rhythm in an ensemble contains the same number of beats, each subdivid
 
 Example:
 <a href="http://www.songtrellis.com/playRhythm?bpm=99&rhythm=*BOB-***S-**OO-BO*O-****,*B*B-**O*-*B**-*OO*-*OB*,1001-0100-1001-0100-1011">rhythm=*BOB-***S-**OO-BO*O-****,*B*B-**O*-*B**-*OO*-*OB*,1001-0100-1001-0100-1011</a>
+
+**12) It should be possible to decompose a rhythm into a sequence of groups of varying sizes and to describe the rhythm as the sum of those group sizes recorded term by term from first to last.**
+
+During my rhythm studies, I discovered that when there was a series of hits in sequential subdivisions of the rhythm followed by any number of rests, my ear seemed to chunk that part of the rhythm into a single memorable chunk. My perception of the rhythm was sensitive to the size of the chunks that I was hearing and whether the chunk sizes were of even or odd length. 
+
+I started to classify rhythms into different arithmetic sums that added up to equal the number of subdivisions necessary to register the entire length of the rhythm. This allowed me to recognize when different rhythms could be heard to be classified by the same chunking scheme. I started to think of these rhythms as belonging to the same family.
+
+ Since rhythm families seemed to share the same "bone structure", I started to call the sum of chunk sizes for a rhythm family that family's **rhythm skeleton**.
+
+I wanted to be able to calculate a rhythm skeleton for any rhythm that was shown in my rhythm compendium, so I added to the language definition the ability to define a rhythm by the sum of its chunks. Since I wanted to be able to stretch such a definition over any number of beats as was possible using the existing beat with subdivisions description, I decided this description flavor would consist of beat number followed by a bracketed sum of integers.
+
+By thinking a rhythm as a series of decomposable groups rather than a sequence of 16 hits, I could remember many rhythms as a sequence of perhaps 5 to 7 groups of different sizes, making them much easier to memorize.
+
+Also recognizing that a rhythm was a member of a family with a characteristic feeling, for variety's sake during a performance I could learn to substitute other members of the family for the rhythm originally called for in the performance and still maintain the overall feel that the original contributed to its ensemble. I could vary what I was playing adding interest to my performance, while retaining the overall feeling of my performance. 
+
+Being able to recognize different families of rhythm, I also was able to create surprise when I felt a performance required it by deciding to play a rhythm with a strongly contrasting skeleton feeling to give my listener's ears a jolt.
+
+Examples of rhythm described additively, which characterize different rhythm families:
+
+- [rhythm=4[3+3+2+2+3+3]](http://www.songtrellis.com/playRhythm?rhythm=4[3+3+2+2+3+3]&bpm=84) 
+
+   This would be precisely equivalent to the description [rhythm=1001-0010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1010-0100&bpm=84)
+
+Other rhythms that share this base skeleton structure of 3+3+2+2+3+3 would be
+
+- [rhythm=1101-1010-1011-0110](http://www.songtrellis.com/playRhythm?rhythm=1101-1010-1011-0110&bpm=84)
+- [rhythm=1101-0010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1101-0010-1010-0100&bpm=84)
+- [rhythm=1001-1010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-1010-1010-0100&bpm=84)
+- [rhythm=1001-0010-1011-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1011-0100&bpm=84)
+- [rhythm=1001-0010-1010-0110](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1010-0110&bpm=84)
+
+A different rhythm skeleton expressed additively:
+
+- [rhythm=4[2+5+4+3+2](http://www.songtrellis.com/playRhythm?rhythm=4[2+5+4+3+2]&bpm=112)
+
+Expressed using subdivided beat notation, this is the same as:
+
+- [rhythm=1010-0001-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-0001-0010&bpm=112)
+
+Some other members of this family:
+- [rhythm=1011-1101-1101-1010](http://www.songtrellis.com/playRhythm?rhythm=1011-1101-1101-1010&bpm=112)
+- [rhythm=1011-1001-1001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-1001-1001-0010&bpm=112)
+- [rhythm=1011-0001-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-0001-0001-0010&bpm=112)
+- [rhythm=1011-1101-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-0001-0001-0010&bpm=112)
+- [rhythm=1010-0001-1101-0010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-1101-0010&bpm=112)
+- [rhythm=1010-0001-0001-1010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-1101-0010&bpm=112)
