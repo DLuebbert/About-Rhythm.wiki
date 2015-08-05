@@ -1,7 +1,7 @@
 I intend that this WIKI will document an ever increasing proportion of what I and others know about 
 - **[notating, performing and sharing rhythms via the web](https://github.com/DLuebbert/About-Rhythm/wiki/Notating,-performing-and-sharing-rhythms-for-the-web)** 
-- **inventing original rhythms**
 - **understanding and analyzing rhythms**
+- **inventing original rhythms**
 - **learning and performing rhythms** and 
 - **composing music using a rhythm vocabulary**.
 
