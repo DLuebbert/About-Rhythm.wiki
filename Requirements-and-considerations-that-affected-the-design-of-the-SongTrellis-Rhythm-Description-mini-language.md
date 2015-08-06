@@ -138,10 +138,15 @@ Examples of rhythm described additively, which characterize different rhythm fam
 Other rhythms that share this base skeleton structure of 3+3+2+2+3+3 would be
 
 - [rhythm=1101-1010-1011-0110](http://www.songtrellis.com/playRhythm?rhythm=1101-1010-1011-0110&bpm=84)
+We've filled every group, leaving a rest at the end of each group to provide an inter-group boundary
 - [rhythm=1101-0010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1101-0010-1010-0100&bpm=84)
+Here we've filled only the first group of three as much as we can
 - [rhythm=1001-1010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-1010-1010-0100&bpm=84)
+Filled the second group of three leaving all of the others unfilled
 - [rhythm=1001-0010-1011-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1011-0100&bpm=84)
+Filled the third group of three leaving the other unfilled
 - [rhythm=1001-0010-1010-0110](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1010-0110&bpm=84)
+Filled the fourth group of three, leaving the others unfilled
 
 A different rhythm skeleton expressed additively:
 
@@ -153,8 +158,14 @@ Expressed using subdivided beat notation, this is the same as:
 
 Some other members of this family:
 - [rhythm=1011-1101-1101-1010](http://www.songtrellis.com/playRhythm?rhythm=1011-1101-1101-1010&bpm=112)
+Filled the groups of 5, 4 and 3 as much as we can without erasing a group boundary
 - [rhythm=1011-1001-1001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-1001-1001-0010&bpm=112)
+Three hits at the beginning of the group of five, two hits at the begin of the group of four
 - [rhythm=1011-0001-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-0001-0001-0010&bpm=112)
+Two hits for the group of five with all others unfilled
 - [rhythm=1011-1101-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-0001-0001-0010&bpm=112)
+The group of 5 filled, with all other left unfilled except for their initial hit
 - [rhythm=1010-0001-1101-0010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-1101-0010&bpm=112)
+The group of four filled with three, all others just have their initial hit
 - [rhythm=1010-0001-0001-1010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-1101-0010&bpm=112)
+The group of three filled with two hits, all others just have their initial hit
