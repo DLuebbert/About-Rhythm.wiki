@@ -131,7 +131,10 @@ Being able to recognize different families of rhythm, I also was able to create 
 
 Examples of rhythm described additively, which characterize different rhythm families:
 
-- [rhythm=4[3+3+2+2+3+3]](http://www.songtrellis.com/playRhythm?rhythm=4[3+3+2+2+3+3]&bpm=84) 
+- [rhythm=4[3+3+2+2+3+3]](http://www.songtrellis.com/playRhythm?rhythm=4[3+3+2+2+3+3]&bpm=84)
+
+You'll be able to feel the impulse of this pattern by counting out each term of the sum:
+**One**-Two-Three-**One**-Two-Three-**One**-Two-**One**-Two-**One**-Two-Three-**One**-Two-Three 
 
    This would be precisely equivalent to the description [rhythm=1001-0010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1010-0100&bpm=84)
 
