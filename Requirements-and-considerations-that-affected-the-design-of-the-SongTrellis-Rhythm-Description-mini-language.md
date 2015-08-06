@@ -133,7 +133,7 @@ Examples of rhythm described additively, which characterize different rhythm fam
 
 - [rhythm=4[3+3+2+2+3+3]](http://www.songtrellis.com/playRhythm?rhythm=4[3+3+2+2+3+3]&bpm=84)
 
-You'll be able to feel the impulse of this pattern by counting out each term of the sum:
+You'll be able to feel the impulse and shape of this pattern by counting out each term of the sum:
 **One**-Two-Three-**One**-Two-Three-**One**-Two-**One**-Two-**One**-Two-Three-**One**-Two-Three 
 
    This would be precisely equivalent to the description [rhythm=1001-0010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1010-0100&bpm=84)
@@ -154,7 +154,8 @@ Filled the fourth group of three, leaving the others unfilled
 A different rhythm skeleton expressed additively:
 
 - [rhythm=4[2+5+4+3+2]](http://www.songtrellis.com/playRhythm?rhythm=4[2+5+4+3+2]&bpm=112)
-You can feel the outline of this rhythm by counting out each term of the sum:
+
+You can feel the impulse and shape  of this rhythm by counting out each term of the sum:
 **One**-Two-**One**-Two-Three-Four-Five-**One**-Two-Three-Four-**One**-Two-Three-**One**-Two
 
 Expressed using subdivided beat notation, this is the same as:
