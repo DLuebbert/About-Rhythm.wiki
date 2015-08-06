@@ -169,7 +169,7 @@ Filled the groups of 5, 4 and 3 as much as we can without erasing a group bounda
 Three hits at the beginning of the group of five, two hits at the begin of the group of four
 - [rhythm=1011-0001-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-0001-0001-0010&bpm=64)
 Two hits for the group of five with all others unfilled
-- [rhythm=1011-1101-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-0001-0001-0010&bpm=64)
+- [rhythm=1011-1101-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-1101-0001-0010&bpm=64)
 The group of 5 filled, with all other left unfilled except for their initial hit
 - [rhythm=1010-0001-1101-0010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-1101-0010&bpm=64)
 The group of four filled with three, all others just have their initial hit
