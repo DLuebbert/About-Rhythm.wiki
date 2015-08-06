@@ -71,7 +71,7 @@ The rhythm  pattern string [100-010-001-000](http://www.songtrellis.com/playRhyt
 
 
 | 1 |   |   | 2 |   |   | 3 |   |   | 4 |   |   |
-
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | X | * | * | * | X | * | * | * | X | * | * | * |
 
 which tells the drummer to make a sound every fourth square.
