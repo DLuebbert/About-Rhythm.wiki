@@ -173,5 +173,5 @@ Two hits for the group of five with all others unfilled
 The group of 5 filled, with all other left unfilled except for their initial hit
 - [rhythm=1010-0001-1101-0010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-1101-0010&bpm=64)
 The group of four filled with three, all others just have their initial hit
-- [rhythm=1010-0001-0001-1010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-1101-0010&bpm=64)
+- [rhythm=1010-0001-0001-1010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-0001-1010&bpm=64)
 The group of three filled with two hits, all others just have their initial hit
