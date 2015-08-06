@@ -131,47 +131,47 @@ Being able to recognize different families of rhythm, I also was able to create 
 
 Examples of rhythm described additively, which characterize different rhythm families:
 
-- [rhythm=4[3+3+2+2+3+3]](http://www.songtrellis.com/playRhythm?rhythm=4[3+3+2+2+3+3]&bpm=84)
+- [rhythm=4[3+3+2+2+3+3]](http://www.songtrellis.com/playRhythm?rhythm=4[3+3+2+2+3+3]&bpm=64)
 
 You'll be able to feel the impulse and shape of this pattern by counting out each term of the sum:
 **One**-Two-Three-**One**-Two-Three-**One**-Two-**One**-Two-**One**-Two-Three-**One**-Two-Three 
 
-   This would be precisely equivalent to the description [rhythm=1001-0010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1010-0100&bpm=84)
+   This would be precisely equivalent to the description [rhythm=1001-0010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1010-0100&bpm=64)
 
 Other rhythms that share this base skeleton structure of 3+3+2+2+3+3 would be
 
-- [rhythm=1101-1010-1011-0110](http://www.songtrellis.com/playRhythm?rhythm=1101-1010-1011-0110&bpm=84)
+- [rhythm=1101-1010-1011-0110](http://www.songtrellis.com/playRhythm?rhythm=1101-1010-1011-0110&bpm=64)
 We've filled every group, leaving a rest at the end of each group to provide an inter-group boundary
-- [rhythm=1101-0010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1101-0010-1010-0100&bpm=84)
+- [rhythm=1101-0010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1101-0010-1010-0100&bpm=64)
 Here we've filled only the first group of three as much as we can
-- [rhythm=1001-1010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-1010-1010-0100&bpm=84)
+- [rhythm=1001-1010-1010-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-1010-1010-0100&bpm=64)
 Filled the second group of three leaving all of the others unfilled
-- [rhythm=1001-0010-1011-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1011-0100&bpm=84)
+- [rhythm=1001-0010-1011-0100](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1011-0100&bpm=64)
 Filled the third group of three leaving the other unfilled
-- [rhythm=1001-0010-1010-0110](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1010-0110&bpm=84)
+- [rhythm=1001-0010-1010-0110](http://www.songtrellis.com/playRhythm?rhythm=1001-0010-1010-0110&bpm=64)
 Filled the fourth group of three, leaving the others unfilled
 
 A different rhythm skeleton expressed additively:
 
-- [rhythm=4[2+5+4+3+2]](http://www.songtrellis.com/playRhythm?rhythm=4[2+5+4+3+2]&bpm=112)
+- [rhythm=4[2+5+4+3+2]](http://www.songtrellis.com/playRhythm?rhythm=4[2+5+4+3+2]&bpm=64)
 
 You can feel the impulse and shape  of this rhythm by counting out each term of the sum:
 **One**-Two-**One**-Two-Three-Four-Five-**One**-Two-Three-Four-**One**-Two-Three-**One**-Two
 
 Expressed using subdivided beat notation, this is the same as:
 
-- [rhythm=1010-0001-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-0001-0010&bpm=112)
+- [rhythm=1010-0001-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-0001-0010&bpm=64)
 
 Some other members of this family:
-- [rhythm=1011-1101-1101-1010](http://www.songtrellis.com/playRhythm?rhythm=1011-1101-1101-1010&bpm=112)
+- [rhythm=1011-1101-1101-1010](http://www.songtrellis.com/playRhythm?rhythm=1011-1101-1101-1010&bpm=64)
 Filled the groups of 5, 4 and 3 as much as we can without erasing a group boundary
-- [rhythm=1011-1001-1001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-1001-1001-0010&bpm=112)
+- [rhythm=1011-1001-1001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-1001-1001-0010&bpm=64)
 Three hits at the beginning of the group of five, two hits at the begin of the group of four
-- [rhythm=1011-0001-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-0001-0001-0010&bpm=112)
+- [rhythm=1011-0001-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-0001-0001-0010&bpm=64)
 Two hits for the group of five with all others unfilled
-- [rhythm=1011-1101-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-0001-0001-0010&bpm=112)
+- [rhythm=1011-1101-0001-0010](http://www.songtrellis.com/playRhythm?rhythm=1011-0001-0001-0010&bpm=64)
 The group of 5 filled, with all other left unfilled except for their initial hit
-- [rhythm=1010-0001-1101-0010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-1101-0010&bpm=112)
+- [rhythm=1010-0001-1101-0010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-1101-0010&bpm=64)
 The group of four filled with three, all others just have their initial hit
-- [rhythm=1010-0001-0001-1010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-1101-0010&bpm=112)
+- [rhythm=1010-0001-0001-1010](http://www.songtrellis.com/playRhythm?rhythm=1010-0001-1101-0010&bpm=64)
 The group of three filled with two hits, all others just have their initial hit
