@@ -151,6 +151,8 @@ Filled the fourth group of three, leaving the others unfilled
 A different rhythm skeleton expressed additively:
 
 - [rhythm=4[2+5+4+3+2]](http://www.songtrellis.com/playRhythm?rhythm=4[2+5+4+3+2]&bpm=112)
+You can feel the outline of this rhythm by counting out each term of the sum:
+**One**-Two-**One**-Two-Three-Four-Five-**One**-Two-Three-Four-**One**-Two-Three-**One**-Two
 
 Expressed using subdivided beat notation, this is the same as:
 
