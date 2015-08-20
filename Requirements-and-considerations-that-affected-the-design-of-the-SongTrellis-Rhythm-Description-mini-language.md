@@ -53,7 +53,7 @@ a five subdivision sequence of hits or rests
 and  [101010](http://www.songtrellis.com/playRhythm?rhythm=101010)
 
 would specify the box notation
-|:-:|:-:|:-:|:-:|:-:|:-:|
+
 | X | * | X | * | X | * |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 
