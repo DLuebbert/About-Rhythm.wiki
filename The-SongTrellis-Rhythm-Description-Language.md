@@ -29,23 +29,23 @@ Because of the visual similarity between the '0' symbol used to describe rests i
 
 Other symbols that are predefined in the language are:
 
-**- H - Heel tone
+- **H - Heel tone**
 
-- T - Touch
+- **T - Touch**
 
-- M - Muffled tone
+- **M - Muffled tone**
 
-- r - rim strike with single finger
+- **r - rim strike with single finger**
 
-- So - Tone sound produced using a stick
+- **So - Tone sound produced using a stick**
 
-- Ss - Sound produced by striking the drum side with a stick
+- **Ss - Sound produced by striking the drum side with a stick**
 
-- X - for an undifferentiated bell sound
+- **X - for an undifferentiated bell sound**
 
-- L - for the low tone of a two tone bell
+- **L - for the low tone of a two tone bell**
 
-- H - for the high tone of a two tone bell**
+- **H - for the high tone of a two tone bell**
 
 SongTrellis's Play Rhythm service plays predefined MIDI sounds to perform any of the symbols that it recognizes. It's possible to send parameters to the Play Rhythm service to change these preset performance sounds. 
 
@@ -53,12 +53,12 @@ The famous drum teacher Olatunji used an alternate set of symbols to describe bo
 
 Olatunji's drum sound alphabet included
 
-- G - for Gun (Bass hit produced by the strong hand)
-- D - for Dun (Bass hit produced by the weaker hand)
-- g - for Go (Tone hit produced by the strong hand)
-- d - for Do (Tone hit produced by then weaker hand)
-- p - for Pa (Slap produced by the strong hand)
-- t - for Ta (Slap produced by the weaker hand)
+- **G - for Gun (Bass hit produced by the strong hand)**
+- **D - for Dun (Bass hit produced by the weaker hand)**
+- **g - for Go (Tone hit produced by the strong hand)**
+- **d - for Do (Tone hit produced by then weaker hand)**
+- **p - for Pa (Slap produced by the strong hand)**
+- **t - for Ta (Slap produced by the weaker hand)**
 
 
 **The boundaries between beats in a pattern are marked using the '-' (hyphen) symbol.**
