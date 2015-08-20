@@ -47,6 +47,7 @@ In my rhythm specifications,  a string like [OOSBS](http://www.songtrellis.com/p
 would produce the box notation
 
 | O | O | S | B | S |
+|:-:|:-:|:-:|:-:|:-:|
 
 a five subdivision sequence of hits or rests
 
