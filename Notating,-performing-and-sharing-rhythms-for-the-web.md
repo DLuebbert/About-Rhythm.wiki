@@ -2,6 +2,6 @@
 
 - [The SongTrellis Rhythm Description mini-language](https://github.com/DLuebbert/About-Rhythm/wiki/The-SongTrellis-Rhythm-Description-Language)
 
-- [The parameter format used in SongTrellis Play Rhythm URLs](https://github.com/DLuebbert/About-Rhythm/wiki/The-parameter-format-used-in-a-Play-Rhythm-URL)
+- [The parameter format used for SongTrellis Play Rhythm URLs](https://github.com/DLuebbert/About-Rhythm/wiki/The-parameter-format-used-for-Play-Rhythm-URLs)
 
 - [Requirements and considerations that affected the design of the SongTrellis Rhythm Description mini-language](https://github.com/DLuebbert/About-Rhythm/wiki/Requirements-and-considerations-that-affected-the-design-of-the-SongTrellis-Rhythm-Description-mini-language)
