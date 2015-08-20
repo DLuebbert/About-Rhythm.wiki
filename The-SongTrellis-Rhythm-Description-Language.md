@@ -29,7 +29,7 @@ Because of the visual similarity between the '0' symbol used to describe rests i
 
 Other symbols that are predefined in the language are:
 
-- H - Heel tone
+**- H - Heel tone
 
 - T - Touch
 
@@ -45,7 +45,7 @@ Other symbols that are predefined in the language are:
 
 - L - for the low tone of a two tone bell
 
-- H - for the high tone of a two tone bell
+- H - for the high tone of a two tone bell**
 
 SongTrellis's Play Rhythm service plays predefined MIDI sounds to perform any of the symbols that it recognizes. It's possible to send parameters to the Play Rhythm service to change these preset performance sounds. 
 
