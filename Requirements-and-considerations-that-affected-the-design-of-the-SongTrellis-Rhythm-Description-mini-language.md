@@ -55,6 +55,7 @@ and  [101010](http://www.songtrellis.com/playRhythm?rhythm=101010)
 would specify the box notation
 
 | X | * | X | * | X | * |
+|:-:|:-:|:-:|:-:|:-:|:-:|
 
 a six subdivision pattern. (The X in the box notation produced translates a 1 specification as 'make a generic hit' and a 0 as 'rest for this subdivision of the pattern's duration').
 
